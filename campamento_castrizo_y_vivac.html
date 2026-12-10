@@ -1,0 +1,2978 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campamento Castrizo y Vivac | 15 Días de Aventura y Deporte en Benagéber (9–16 años)</title>
+  <meta name="description" content="Campamento de verano de estilo militar, naturaleza y deporte en Benagéber (Valencia) para jóvenes de 9 a 16 años. Turnos de 15 días. 450 plazas disponibles." />
+
+  <!-- Google Fonts: Chakra Petch (Titulares Tácticos) & Plus Jakarta Sans (Lectura Limpia) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- MapLibre GL JS v4.7.1 para Mapa Topográfico 3D Interactivo -->
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuración de Paleta Camuflaje Aclarado + Acentos -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forestDeep: '#162D1E',
+            brownDeep: '#3D2B1F',
+            sageLight: '#E2E9DD',
+            oliveSoft: '#D3DEC9',
+            mossLight: '#C5D3BA',
+            sandLight: '#EBE3D7',
+            earthSoft: '#DFD3C2',
+            khakiLight: '#E6DFD3',
+            cardWarm: '#F7F4ED',
+            cardWarmAlt: '#F3EFE6',
+            oliveMid: '#4A684C',
+            earthMid: '#7A5C43',
+            accent: '#FF5E1A',
+            accentHover: '#E04B0B',
+            neonLime: '#B8F226',
+          },
+          fontFamily: {
+            display: ['"Chakra Petch"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'tactical': '0 12px 32px -10px rgba(22, 45, 30, 0.14)',
+            'cta': '0 10px 25px -5px rgba(255, 94, 26, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #E2E9DD;
+      color: #162D1E;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Chakra Petch', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    /* Fondo Camuflaje Verde Aclarado (Salvia, Oliva Suave, Musgo Claro y Arena) */
+    .bg-camo-green {
+      background-color: #E2E9DD;
+      background-image: url("data:image/svg+xml,%3Csvg width='520' height='520' viewBox='0 0 520 520' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='520' height='520' fill='%23E2E9DD'/%3E%3Cpath d='M35 65 C75 20, 165 30, 195 85 C225 140, 175 215, 115 210 C55 205, -5 110, 35 65 Z' fill='%23D3DEC9' opacity='0.85'/%3E%3Cpath d='M310 40 C375 10, 470 50, 485 115 C500 180, 430 230, 365 215 C300 200, 245 70, 310 40 Z' fill='%23C5D3BA' opacity='0.65'/%3E%3Cpath d='M160 265 C225 235, 310 275, 325 340 C340 405, 270 465, 200 450 C130 435, 95 295, 160 265 Z' fill='%23EBE3D7' opacity='0.72'/%3E%3Cpath d='M390 310 C445 280, 505 320, 510 385 C515 450, 455 495, 395 480 C335 465, 335 340, 390 310 Z' fill='%23D3DEC9' opacity='0.85'/%3E%3Cpath d='M15 340 C65 310, 115 350, 110 410 C105 470, 45 500, 5 470 C-25 445, -35 370, 15 340 Z' fill='%23C5D3BA' opacity='0.65'/%3E%3C/svg%3E");
+      background-size: 520px 520px;
+    }
+
+    /* Fondo Camuflaje Marrón Tierra y Arena Aclarado (Arena, Tierra Suave, Caqui y Oliva Pastel) */
+    .bg-camo-brown {
+      background-color: #EBE3D7;
+      background-image: url("data:image/svg+xml,%3Csvg width='520' height='520' viewBox='0 0 520 520' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='520' height='520' fill='%23EBE3D7'/%3E%3Cpath d='M45 55 C110 20, 205 45, 220 110 C235 175, 165 225, 100 205 C35 185, -20 90, 45 55 Z' fill='%23DFD3C2' opacity='0.88'/%3E%3Cpath d='M325 60 C395 30, 480 75, 480 145 C480 215, 405 250, 340 225 C275 200, 255 90, 325 60 Z' fill='%23E6DFD3' opacity='0.9'/%3E%3Cpath d='M180 245 C245 215, 330 255, 340 325 C350 395, 275 455, 205 435 C135 415, 115 275, 180 245 Z' fill='%23D3DEC9' opacity='0.52'/%3E%3Cpath d='M375 305 C435 280, 500 325, 495 390 C490 455, 425 495, 365 470 C305 445, 315 330, 375 305 Z' fill='%23DFD3C2' opacity='0.85'/%3E%3Cpath d='M20 315 C75 290, 125 335, 115 400 C105 465, 40 495, 0 460 C-30 430, -35 340, 20 315 Z' fill='%23E6DFD3' opacity='0.88'/%3E%3C/svg%3E");
+      background-size: 520px 520px;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulso indicador plazas */
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.6; }
+    }
+    .pulse-dot {
+      animation: pulseDot 2s infinite ease-in-out;
+    }
+
+    /* Microinteracción tarjetas */
+    .hover-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .hover-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -12px rgba(22, 45, 30, 0.16);
+    }
+
+    /* Ajustes visuales MapLibre GL */
+    .maplibregl-ctrl-attrib {
+      font-size: 10px !important;
+      background: rgba(247, 244, 237, 0.88) !important;
+      color: #162D1E !important;
+      border-radius: 8px 0 0 0;
+    }
+    .maplibregl-popup-content {
+      background-color: #F7F4ED !important;
+      color: #162D1E !important;
+      border: 1.5px solid #4A684C !important;
+      border-radius: 14px !important;
+      padding: 12px 14px !important;
+      box-shadow: 0 10px 25px rgba(22, 45, 30, 0.2) !important;
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-neonLime selection:text-forestDeep">
+
+  <!-- ===================================================================== -->
+  <!-- 1. BARRA DE NAVEGACIÓN FIJA (STICKY NAVBAR)                            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-cardWarm/95 backdrop-blur-md border-b border-oliveMid/20 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logotipo Vectorial SVG Moderno -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Inicio Campamento Castrizo y Vivac">
+          <div class="w-11 h-11 rounded-xl bg-forestDeep flex items-center justify-center shadow-sm group-hover:bg-oliveMid transition-colors border border-neonLime/40">
+            <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Montaña -->
+              <path d="M6 34L17 15L25 27L31 19L42 34H6Z" fill="#4A684C" stroke="#B8F226" stroke-width="2" stroke-linejoin="round"/>
+              <!-- Tienda de Vivac -->
+              <path d="M16 34L24 21L32 34H16Z" fill="#FF5E1A"/>
+              <path d="M24 21L24 34" stroke="#162D1E" stroke-width="1.8" stroke-linecap="round"/>
+              <!-- Galón Castrense -->
+              <path d="M18.5 10.5L24 6L29.5 10.5" stroke="#B8F226" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20.5 14.5L24 11.5L27.5 14.5" stroke="#F7F4ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-xl sm:text-2xl tracking-tight text-forestDeep leading-none uppercase">
+              CASTRIZO <span class="text-accent">&amp;</span> VIVAC
+            </span>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-brownDeep/80 mt-0.5">
+              Benagéber · Turnos 15 Días
+            </span>
+          </div>
+        </a>
+
+        <!-- Enlaces de Navegación Escritorio -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-forestDeep/90">
+          <a href="#proyecto" class="hover:text-accent transition-colors py-2">El Proyecto</a>
+          <a href="#instalaciones" class="hover:text-accent transition-colors py-2">Instalaciones</a>
+          <a href="#mapa-3d" class="hover:text-accent transition-colors py-2">Mapa 3D y Rutas</a>
+          <a href="#actividades" class="hover:text-accent transition-colors py-2">Actividades</a>
+          <a href="#tarifas" class="hover:text-accent transition-colors py-2">Tarifas (15 días)</a>
+        </nav>
+
+        <!-- Insignia de Plazas + Botón Pre-Reserva + Menú Móvil -->
+        <div class="flex items-center gap-3">
+          <div class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-neonLime/45 border border-forestDeep/20 text-forestDeep text-xs font-extrabold">
+            <span class="w-2 h-2 rounded-full bg-forestDeep pulse-dot"></span>
+            <span>450 Plazas</span>
+          </div>
+
+          <a href="#contacto" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-accent hover:bg-accentHover text-white font-extrabold text-sm shadow-cta transition-all transform hover:-translate-y-0.5">
+            Pre-reservar Plaza
+          </a>
+
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl text-forestDeep bg-sageLight hover:bg-oliveSoft border border-oliveMid/25 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+            <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel Menú Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cardWarm border-t border-oliveMid/20 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-sageLight border border-oliveMid/20 mb-3">
+        <span class="text-xs font-extrabold text-forestDeep uppercase">Duración: 15 Días · 9 a 16 años</span>
+        <span class="text-xs font-extrabold text-forestDeep bg-neonLime px-2.5 py-0.5 rounded-full">450 Plazas</span>
+      </div>
+      <a href="#proyecto" class="mobile-link block px-3 py-2.5 rounded-xl font-bold text-forestDeep hover:bg-sageLight">El Proyecto y Dirección</a>
+      <a href="#instalaciones" class="mobile-link block px-3 py-2.5 rounded-xl font-bold text-forestDeep hover:bg-sageLight">Instalaciones (10 ha)</a>
+      <a href="#mapa-3d" class="mobile-link block px-3 py-2.5 rounded-xl font-bold text-forestDeep hover:bg-sageLight">Mapa Topográfico 3D y Rutas</a>
+      <a href="#actividades" class="mobile-link block px-3 py-2.5 rounded-xl font-bold text-forestDeep hover:bg-sageLight">Actividades y Horario Tipo</a>
+      <a href="#tarifas" class="mobile-link block px-3 py-2.5 rounded-xl font-bold text-forestDeep hover:bg-sageLight">Modalidades y Tarifas (15 días)</a>
+      <a href="#contacto" class="mobile-link block px-3 py-2.5 rounded-xl font-bold text-forestDeep hover:bg-sageLight">Contacto por Correo</a>
+      <div class="pt-2">
+        <a href="#contacto" class="mobile-link block w-full text-center py-3.5 rounded-xl bg-accent hover:bg-accentHover text-white font-extrabold shadow-cta">
+          Pre-reservar Plaza Ahora
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- 2. CABECERA (HERO SECTION - FONDO CAMUFLAJE VERDE ACLARADO)           -->
+    <!-- ===================================================================== -->
+    <section id="inicio" class="relative bg-camo-green pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-oliveMid/20 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Columna Izquierda: Titular, Badges y CTAs -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Badges de 450 Plazas y Turnos de 15 Días -->
+            <div class="inline-flex flex-wrap items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-cardWarm border border-oliveMid/25 shadow-sm">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-neonLime text-forestDeep font-extrabold text-xs uppercase tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-forestDeep pulse-dot"></span>
+                450 Plazas Disponibles
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brownDeep text-cardWarm font-extrabold text-xs uppercase tracking-wide">
+                ⏱ Turnos de 15 Días
+              </span>
+              <span class="text-xs font-bold text-brownDeep">
+                Julio y Agosto · 9 a 16 años
+              </span>
+            </div>
+
+            <!-- Título Principal -->
+            <h1 class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl text-forestDeep uppercase leading-[0.98] tracking-tight">
+              Campamento <span class="text-oliveMid">castrizo</span> y <span class="text-accent">vivac</span>
+            </h1>
+
+            <!-- Subtítulo enfocado en valores -->
+            <p class="text-base sm:text-lg lg:text-xl text-forestDeep/90 leading-relaxed max-w-2xl font-medium">
+              Una experiencia intensiva de <strong class="text-brownDeep font-extrabold">15 días en plena naturaleza</strong> para chicos y chicas de <strong class="text-forestDeep font-extrabold">9 a 16 años</strong>. Cultivamos la <strong class="text-oliveMid font-bold">disciplina positiva, la superación personal, el compañerismo y el hábito deportivo</strong> diario en un entorno seguro, activo y libre de pantallas.
+            </p>
+
+            <!-- Botones CTA -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+              <a href="#tarifas" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-accent hover:bg-accentHover text-white font-extrabold text-base shadow-cta transition-all transform hover:-translate-y-0.5">
+                <span>Ver Tarifas (15 Días)</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a href="#mapa-3d" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-cardWarm hover:bg-sandLight text-forestDeep font-extrabold text-base border-2 border-oliveMid/35 transition-all">
+                <span>Explorar Mapa 3D y Rutas</span>
+              </a>
+            </div>
+
+            <!-- Tarjetas Resumen de Garantía -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-3">
+              <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-cardWarm border border-oliveMid/20 shadow-sm">
+                <div class="w-10 h-10 rounded-xl bg-oliveSoft text-forestDeep flex items-center justify-center shrink-0 font-display font-bold text-lg">
+                  15D
+                </div>
+                <div>
+                  <p class="text-[11px] font-extrabold uppercase text-earthMid">Duración Fija</p>
+                  <p class="text-sm font-bold text-forestDeep">15 Días / 14 Noches</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-cardWarm border border-oliveMid/20 shadow-sm">
+                <div class="w-10 h-10 rounded-xl bg-earthSoft text-brownDeep flex items-center justify-center shrink-0 font-display font-bold text-lg">
+                  10ha
+                </div>
+                <div>
+                  <p class="text-[11px] font-extrabold uppercase text-earthMid">Recinto Privado</p>
+                  <p class="text-sm font-bold text-forestDeep">Benagéber (Valencia)</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-cardWarm border border-oliveMid/20 shadow-sm">
+                <div class="w-10 h-10 rounded-xl bg-oliveSoft text-forestDeep flex items-center justify-center shrink-0 font-display font-bold text-lg">
+                  24/7
+                </div>
+                <div>
+                  <p class="text-[11px] font-extrabold uppercase text-earthMid">Supervisión</p>
+                  <p class="text-sm font-bold text-forestDeep">Monitores y Seguridad</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Visual del Campamento y Cupo de 450 Plazas -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-3xl bg-cardWarm p-3.5 sm:p-4 shadow-tactical border border-oliveMid/25">
+              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-oliveMid">
+                <img 
+                  src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80" 
+                  alt="Acampada y aventura de 15 días en Benagéber" 
+                  class="w-full h-full object-cover object-center"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/4A684C/F7F4ED?text=Campamento+Castrizo+y+Vivac';"
+                />
+                <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-cardWarm/95 backdrop-blur-sm text-forestDeep text-xs font-extrabold uppercase tracking-wider shadow-sm">
+                    📍 Benagéber, Valencia
+                  </span>
+                  <span class="px-3 py-1.5 rounded-xl bg-forestDeep text-neonLime text-xs font-extrabold uppercase tracking-wider shadow-sm">
+                    15 Días de Aventura
+                  </span>
+                </div>
+              </div>
+
+              <!-- Panel de Cupo y Turnos -->
+              <div class="mt-4 p-4 rounded-2xl bg-sandLight border border-earthMid/20">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brownDeep">Aforo Máximo Verano</span>
+                  <span class="text-sm font-extrabold text-accent">450 Plazas Totales</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-earthSoft overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-oliveMid via-forestDeep to-accent rounded-full" style="width: 74%;"></div>
+                </div>
+                <div class="mt-2.5 flex items-center justify-between text-xs text-brownDeep font-semibold">
+                  <span>4 turnos quincenales de 15 días</span>
+                  <span class="font-extrabold text-forestDeep">Inscripción abierta</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. EL PROYECTO Y DIRECCIÓN (CARLOS - FONDO CAMUFLAJE MARRÓN ACLARADO) -->
+    <!-- ===================================================================== -->
+    <section id="proyecto" class="py-16 sm:py-24 bg-camo-brown border-b border-earthMid/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center reveal">
+          
+          <!-- Ficha del Director: Carlos -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-cardWarm p-6 sm:p-8 border border-earthMid/25 shadow-tactical">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brownDeep text-neonLime text-xs font-extrabold uppercase tracking-wider mb-5">
+                Dirección del Proyecto
+              </div>
+              
+              <div class="flex items-center gap-4 mb-6">
+                <div class="w-20 h-20 rounded-2xl bg-forestDeep text-neonLime flex items-center justify-center shrink-0 shadow-md border-2 border-neonLime">
+                  <svg class="w-11 h-11" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-3xl text-forestDeep uppercase leading-none">Carlos</h3>
+                  <p class="text-sm font-extrabold text-earthMid mt-1">Exmilitar · Director General</p>
+                  <p class="text-xs text-forestDeep/80 font-semibold mt-0.5">Especialista en instrucción juvenil, montaña y vivac</p>
+                </div>
+              </div>
+
+              <blockquote class="p-4 rounded-2xl bg-sageLight/80 border-l-4 border-accent text-sm sm:text-base text-forestDeep italic leading-relaxed font-medium">
+                "En 15 días lejos de las pantallas, los jóvenes descubren su verdadera capacidad de superación, aprenden a convivir en equipo y adquieren hábitos deportivos que les acompañan todo el año."
+              </blockquote>
+
+              <div class="mt-6 pt-5 border-t border-earthMid/15 grid grid-cols-2 gap-4 text-center">
+                <div class="p-3 rounded-xl bg-sandLight border border-earthMid/15">
+                  <span class="block font-display font-bold text-2xl text-brownDeep">15 Días</span>
+                  <span class="text-xs font-bold text-earthMid">Inmersión en naturaleza</span>
+                </div>
+                <div class="p-3 rounded-xl bg-sageLight border border-oliveMid/15">
+                  <span class="block font-display font-bold text-2xl text-forestDeep">2 Grupos</span>
+                  <span class="text-xs font-bold text-oliveMid">9–12 y 13–16 años</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Pedagogía, Seguridad y Grupos de Edad -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-earthSoft text-brownDeep text-xs font-extrabold uppercase tracking-wider">
+              Rigor, Seguridad y Confianza para Familias
+            </div>
+            <h2 class="font-display font-bold text-4xl sm:text-5xl text-brownDeep uppercase leading-tight">
+              Disciplina positiva adaptada a <span class="text-forestDeep">jóvenes de 9 a 16 años</span>
+            </h2>
+            <p class="text-base sm:text-lg text-brownDeep/90 leading-relaxed">
+              Bajo la dirección de <strong>Carlos</strong>, exmilitar con amplia experiencia en liderazgo y formación al aire libre, el <strong>Campamento castrizo y vivac</strong> transforma los valores clásicos de esfuerzo, orden, respeto y compañerismo en una aventura educativa segura y apasionante de <strong>15 días de duración</strong>.
+            </p>
+            <p class="text-base text-brownDeep/85 leading-relaxed">
+              Cada participante se integra en una escuadra acorde a su franja de edad: <strong>Grupo Pequeños (9, 10 y 11 años)</strong> y <strong>Grupo Mayores (12 a 16 años)</strong>, adaptando tanto la exigencia deportiva y las actividades tácticas como los turnos de comedor y descanso.
+            </p>
+
+            <!-- 3 Garantías para Padres -->
+            <div class="grid sm:grid-cols-3 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-cardWarm border border-earthMid/20 hover-card">
+                <div class="w-10 h-10 rounded-xl bg-forestDeep text-neonLime flex items-center justify-center mb-3">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-forestDeep uppercase">Equipo Titulado</h3>
+                <p class="text-xs sm:text-sm text-brownDeep/85 mt-1 leading-relaxed">
+                  Monitores de tiempo libre, técnicos deportivos e instructores de montaña con ratio reducido por grupo.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-cardWarm border border-earthMid/20 hover-card">
+                <div class="w-10 h-10 rounded-xl bg-brownDeep text-neonLime flex items-center justify-center mb-3">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brownDeep uppercase">Protocolo 24h</h3>
+                <p class="text-xs sm:text-sm text-brownDeep/85 mt-1 leading-relaxed">
+                  Enfermería de campaña, socorrista en piscina, seguros RC/accidentes y menús adaptados a alergias.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-cardWarm border border-earthMid/20 hover-card">
+                <div class="w-10 h-10 rounded-xl bg-forestDeep text-neonLime flex items-center justify-center mb-3">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-forestDeep uppercase">Ciclo de 15 Días</h3>
+                <p class="text-xs sm:text-sm text-brownDeep/85 mt-1 leading-relaxed">
+                  Progresión real durante 15 días: desde nociones básicas hasta la gran expedición y vivac final.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. INSTALACIONES Y MAPA TOPOGRÁFICO 3D (FONDO CAMUFLAJE VERDE)        -->
+    <!-- ===================================================================== -->
+    <section id="instalaciones" class="py-16 sm:py-24 bg-camo-green border-b border-oliveMid/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Encabezado Instalaciones -->
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cardWarm border border-oliveMid/25 text-forestDeep text-xs font-extrabold uppercase tracking-wider mb-4 shadow-sm">
+            📍 Benagéber · Interior de Valencia
+          </div>
+          <h2 class="font-display font-bold text-4xl sm:text-5xl text-forestDeep uppercase leading-tight">
+            Recinto privado de <span class="text-accent">10 hectáreas</span> y entorno topográfico
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-forestDeep/85">
+            Una finca cerrada rodeada de pinares y relieves montañosos junto al embalse de Benagéber, equipada para combinar descanso cómodo, deporte y vivac auténtico.
+          </p>
+        </div>
+
+        <!-- 4 Tarjetas de Instalaciones -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16 reveal">
+          <!-- Literas -->
+          <div class="bg-cardWarm rounded-3xl p-6 border border-oliveMid/20 shadow-sm hover-card">
+            <div class="w-14 h-14 rounded-2xl bg-oliveSoft text-forestDeep flex items-center justify-center mb-5">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v11m0-4h18m0 4v-8a2 2 0 00-2-2H7a2 2 0 00-2 2v4m16 0h-2M5 7h14a2 2 0 012 2v1H3V9a2 2 0 012-2z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-forestDeep uppercase">Literas</h3>
+            <p class="mt-2 text-sm text-forestDeep/80 leading-relaxed">
+              Barracones amplios y ventilados con literas cómodas, taquillas personales y módulos de aseos y duchas inmediatos.
+            </p>
+          </div>
+
+          <!-- Pista Deportiva -->
+          <div class="bg-cardWarm rounded-3xl p-6 border border-oliveMid/20 shadow-sm hover-card">
+            <div class="w-14 h-14 rounded-2xl bg-accent/15 text-accent flex items-center justify-center mb-5">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-forestDeep uppercase">Pista Deportiva</h3>
+            <p class="mt-2 text-sm text-forestDeep/80 leading-relaxed">
+              Circuito de obstáculos adaptado por edades, explanada de instrucción física y pistas polideportivas al aire libre.
+            </p>
+          </div>
+
+          <!-- Piscina -->
+          <div class="bg-cardWarm rounded-3xl p-6 border border-oliveMid/20 shadow-sm hover-card">
+            <div class="w-14 h-14 rounded-2xl bg-sky-600/15 text-sky-800 flex items-center justify-center mb-5">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15c2.483 0 4.345-1 6-3 1.655 2 3.517 3 6 3s4.345-1 6-3M3 19c2.483 0 4.345-1 6-3 1.655 2 3.517 3 6 3s4.345-1 6-3M8 10V6a2 2 0 114 0v4" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-forestDeep uppercase">Piscina</h3>
+            <p class="mt-2 text-sm text-forestDeep/80 leading-relaxed">
+              Piscina privada dentro de la finca con vigilancia constante de socorrista para baño diario y juegos acuáticos.
+            </p>
+          </div>
+
+          <!-- Zonas de Acampada -->
+          <div class="bg-cardWarm rounded-3xl p-6 border border-oliveMid/20 shadow-sm hover-card">
+            <div class="w-14 h-14 rounded-2xl bg-earthSoft text-brownDeep flex items-center justify-center mb-5">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18L12 4 3 20zm9-16v16m0-6l-4 6m4-6l4 6" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-brownDeep uppercase">Zonas de Acampada</h3>
+            <p class="mt-2 text-sm text-forestDeep/80 leading-relaxed">
+              Áreas forestales llanas y balizadas para tiendas de campaña y prácticas nocturnas de vivac bajo supervisión.
+            </p>
+          </div>
+        </div>
+
+        <!-- ================================================================= -->
+        <!-- VISOR TOPOGRÁFICO 3D INTERACTIVO EN BENAGÉBER (MAPLIBRE GL JS)   -->
+        <!-- ================================================================= -->
+        <div id="mapa-3d" class="scroll-mt-24 bg-cardWarm rounded-3xl p-4 sm:p-7 border-2 border-oliveMid/30 shadow-tactical reveal">
+          
+          <!-- Cabecera del Visor 3D -->
+          <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 pb-5 border-b border-oliveMid/20">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-forestDeep text-neonLime text-xs font-extrabold uppercase tracking-wider mb-2">
+                <span>⛰️ Cartografía Topográfica 3D · Benagéber (Valencia)</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-forestDeep uppercase">
+                Relieve 3D, Curvas de Nivel y Descarga de Rutas Oficiales
+              </h3>
+            </div>
+
+            <!-- Controles de Cámara 3D y Capas -->
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button type="button" onclick="setCamera3D()" class="whitespace-nowrap px-3.5 py-2 rounded-xl bg-forestDeep text-neonLime text-xs font-extrabold uppercase tracking-wide hover:bg-oliveMid transition-colors shadow-sm">
+                Vista 3D
+              </button>
+              <button type="button" onclick="setCamera2D()" class="whitespace-nowrap px-3.5 py-2 rounded-xl bg-sageLight text-forestDeep border border-oliveMid/25 text-xs font-extrabold uppercase tracking-wide hover:bg-oliveSoft transition-colors">
+                Cenital 2D
+              </button>
+              <button type="button" id="btn-orbit" onclick="toggleOrbit360()" class="whitespace-nowrap px-3.5 py-2 rounded-xl bg-sageLight text-forestDeep border border-oliveMid/25 text-xs font-extrabold uppercase tracking-wide hover:bg-oliveSoft transition-colors">
+                Rotar 360°
+              </button>
+              <button type="button" id="btn-exaggeration" onclick="toggleExaggeration()" class="whitespace-nowrap px-3.5 py-2 rounded-xl bg-sandLight text-brownDeep border border-earthMid/25 text-xs font-extrabold uppercase tracking-wide hover:bg-earthSoft transition-colors">
+                Relieve: 1.75x
+              </button>
+              <button type="button" id="btn-contours" onclick="toggleContours()" class="whitespace-nowrap px-3.5 py-2 rounded-xl bg-neonLime/45 text-forestDeep border border-forestDeep/20 text-xs font-extrabold uppercase tracking-wide hover:bg-neonLime/70 transition-colors">
+                Curvas Nivel: ON
+              </button>
+              <button type="button" onclick="flyToBaseCamp()" class="whitespace-nowrap px-3.5 py-2 rounded-xl bg-accent text-white text-xs font-extrabold uppercase tracking-wide hover:bg-accentHover transition-colors">
+                Base 10 ha
+              </button>
+            </div>
+          </div>
+
+          <!-- Cuerpo Principal del Mapa 3D + Panel Lateral de Rutas y Descargas -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-5 items-stretch">
+            
+            <!-- Lienzo Interactivo Topográfico 3D (7/8 columnas) -->
+            <div class="lg:col-span-7 xl:col-span-8 relative rounded-2xl overflow-hidden border-2 border-oliveMid/30 bg-sageLight min-h-[400px] sm:min-h-[500px]">
+              <div id="benageber-3d-map" class="w-full h-full min-h-[400px] sm:min-h-[500px]"></div>
+
+              <!-- Leyenda Flotante Compacta en Esquina Superior Izquierda -->
+              <div class="absolute top-3 left-3 z-10 bg-cardWarm/95 backdrop-blur-md p-3 rounded-2xl border border-oliveMid/25 shadow-md text-xs space-y-1.5 max-w-[225px] pointer-events-none">
+                <div class="flex items-center justify-between gap-2 border-b border-oliveMid/15 pb-1">
+                  <p class="font-display font-bold uppercase text-forestDeep text-xs tracking-wider">
+                    Leyenda Topográfica
+                  </p>
+                  <span id="render-engine-badge" class="px-1.5 py-0.5 rounded bg-forestDeep text-neonLime text-[9px] font-extrabold uppercase shrink-0">
+                    Relieve 3D
+                  </span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-sm bg-neonLime border border-forestDeep shrink-0"></span>
+                  <span class="font-semibold text-forestDeep">Base Campamento (10 ha)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-4 h-1 rounded-full bg-accent shrink-0"></span>
+                  <span class="font-semibold text-forestDeep">Ruta Activa en 3D</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-4 h-0.5 border-t-2 border-dashed border-brownDeep shrink-0"></span>
+                  <span class="font-semibold text-brownDeep">Curvas de Nivel (msnm)</span>
+                </div>
+                <p class="text-[10px] text-forestDeep/70 pt-1 border-t border-oliveMid/15">
+                  Arrastra para girar el 3D · Usa + / − para zoom
+                </p>
+              </div>
+            </div>
+
+            <!-- Panel Lateral Derecho: Selector de Rutas, Perfil Altimétrico y Descargas (5/4 columnas) -->
+            <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between bg-sandLight/70 rounded-2xl p-4 sm:p-5 border border-oliveMid/25 space-y-4">
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brownDeep">
+                    Selecciona Ruta (3 disponibles)
+                  </span>
+                  <span class="text-[11px] font-bold text-oliveMid">Clic para ver en 3D</span>
+                </div>
+
+                <!-- Selector de 3 Rutas con Descarga Directa -->
+                <div class="space-y-2.5" id="route-selector-list">
+                  <div onclick="selectMapRoute(0)" id="route-btn-0" role="button" tabindex="0" class="cursor-pointer w-full text-left p-3.5 rounded-xl bg-forestDeep text-white border-2 border-forestDeep shadow-sm transition-all">
+                    <div class="flex items-center justify-between">
+                      <span class="route-level-tag text-[11px] font-extrabold uppercase text-neonLime">Ruta 01 · Nivel Medio</span>
+                      <span class="text-xs font-extrabold">6,4 km</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-1">
+                      <p class="font-display font-bold text-base uppercase leading-tight">Senda del Embalse y Mirador</p>
+                      <button type="button" onclick="event.stopPropagation(); downloadRouteByIndex(0, 'gpx')" class="shrink-0 px-2.5 py-1 rounded-lg bg-accent hover:bg-accentHover text-white text-[11px] font-extrabold uppercase tracking-wide shadow-sm transition-colors" title="Descargar archivo GPX">
+                        ⬇ GPX
+                      </button>
+                    </div>
+                  </div>
+
+                  <div onclick="selectMapRoute(1)" id="route-btn-1" role="button" tabindex="0" class="cursor-pointer w-full text-left p-3.5 rounded-xl bg-cardWarm text-forestDeep border-2 border-oliveMid/20 hover:border-oliveMid transition-all">
+                    <div class="flex items-center justify-between">
+                      <span class="route-level-tag text-[11px] font-extrabold uppercase text-accent">Ruta 02 · Nivel Avanzado</span>
+                      <span class="text-xs font-extrabold">11,8 km</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-1">
+                      <p class="font-display font-bold text-base uppercase leading-tight">Travesía Alto Turia y Barranco</p>
+                      <button type="button" onclick="event.stopPropagation(); downloadRouteByIndex(1, 'gpx')" class="shrink-0 px-2.5 py-1 rounded-lg bg-accent hover:bg-accentHover text-white text-[11px] font-extrabold uppercase tracking-wide shadow-sm transition-colors" title="Descargar archivo GPX">
+                        ⬇ GPX
+                      </button>
+                    </div>
+                  </div>
+
+                  <div onclick="selectMapRoute(2)" id="route-btn-2" role="button" tabindex="0" class="cursor-pointer w-full text-left p-3.5 rounded-xl bg-cardWarm text-forestDeep border-2 border-oliveMid/20 hover:border-oliveMid transition-all">
+                    <div class="flex items-center justify-between">
+                      <span class="route-level-tag text-[11px] font-extrabold uppercase text-oliveMid">Ruta 03 · Iniciación</span>
+                      <span class="text-xs font-extrabold">4,5 km</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-1">
+                      <p class="font-display font-bold text-base uppercase leading-tight">Circuito Orientación y Vivac</p>
+                      <button type="button" onclick="event.stopPropagation(); downloadRouteByIndex(2, 'gpx')" class="shrink-0 px-2.5 py-1 rounded-lg bg-accent hover:bg-accentHover text-white text-[11px] font-extrabold uppercase tracking-wide shadow-sm transition-colors" title="Descargar archivo GPX">
+                        ⬇ GPX
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Ficha Técnica de la Ruta Seleccionada -->
+                <div class="mt-4 p-3.5 rounded-xl bg-cardWarm border border-oliveMid/20 space-y-2.5">
+                  <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="p-2 rounded-lg bg-sageLight">
+                      <span class="block text-[10px] font-extrabold uppercase text-oliveMid">Distancia</span>
+                      <span id="route-stat-dist" class="font-display font-bold text-base text-forestDeep">6,4 km</span>
+                    </div>
+                    <div class="p-2 rounded-lg bg-sageLight">
+                      <span class="block text-[10px] font-extrabold uppercase text-oliveMid">Desnivel +</span>
+                      <span id="route-stat-elev" class="font-display font-bold text-base text-accent">+215 m</span>
+                    </div>
+                    <div class="p-2 rounded-lg bg-sageLight">
+                      <span class="block text-[10px] font-extrabold uppercase text-oliveMid">Tiempo</span>
+                      <span id="route-stat-time" class="font-display font-bold text-base text-forestDeep">2h 15m</span>
+                    </div>
+                  </div>
+
+                  <p id="route-stat-desc" class="text-xs text-forestDeep/85 leading-relaxed">
+                    Recorrido panorámico bordeando las laderas del embalse de Benagéber con puntos de lectura topográfica y balizas de brújula.
+                  </p>
+
+                  <!-- Perfil Altimétrico SVG -->
+                  <div class="pt-1">
+                    <div class="flex items-center justify-between text-[10px] font-bold text-brownDeep mb-1">
+                      <span>Perfil de Elevación (msnm)</span>
+                      <span id="route-stat-alt">545m — 760m</span>
+                    </div>
+                    <div class="w-full h-14 rounded-lg bg-sageLight/70 border border-oliveMid/15 p-1.5 overflow-hidden">
+                      <svg id="elevation-svg" class="w-full h-full" viewBox="0 0 240 50" preserveAspectRatio="none"></svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Botones de Descarga Real GPX y GeoJSON -->
+              <div class="space-y-2 pt-2 border-t border-oliveMid/15">
+                <p class="text-[11px] font-extrabold uppercase tracking-wider text-brownDeep">
+                  Descargar track GPS de la ruta seleccionada:
+                </p>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button type="button" onclick="downloadCurrentRoute('gpx')" class="py-2.5 px-3 rounded-xl bg-accent hover:bg-accentHover text-white font-extrabold text-xs uppercase tracking-wide shadow-sm flex items-center justify-center gap-1.5 transition-colors">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    <span>Descargar GPX</span>
+                  </button>
+                  <button type="button" onclick="downloadCurrentRoute('geojson')" class="py-2.5 px-3 rounded-xl bg-forestDeep hover:bg-oliveMid text-neonLime font-extrabold text-xs uppercase tracking-wide shadow-sm flex items-center justify-center gap-1.5 transition-colors">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    <span>GeoJSON</span>
+                  </button>
+                </div>
+                <button type="button" onclick="downloadAllRoutesGPX()" class="w-full py-2.5 px-3 rounded-xl bg-cardWarm hover:bg-sageLight text-forestDeep border border-oliveMid/30 font-extrabold text-[11px] uppercase tracking-wide flex items-center justify-center gap-1.5 transition-colors">
+                  <span>📦 Descargar Pack Completo (Las 3 Rutas en GPX)</span>
+                </button>
+                <p id="download-feedback" class="hidden text-[11px] font-extrabold text-forestDeep bg-neonLime/70 px-3 py-1.5 rounded-lg text-center"></p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. ACTIVIDADES MILITARES Y HORARIOS (FONDO CAMUFLAJE MARRÓN ACLARADO) -->
+    <!-- ===================================================================== -->
+    <section id="actividades" class="py-16 sm:py-24 bg-camo-brown border-b border-earthMid/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-earthSoft text-brownDeep text-xs font-extrabold uppercase tracking-wider mb-3">
+            Instrucción Juvenil y Aventura · 15 Días
+          </div>
+          <h2 class="font-display font-bold text-4xl sm:text-5xl text-brownDeep uppercase leading-tight">
+            Actividades de estilo militar y <span class="text-forestDeep">horarios del campamento</span>
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-brownDeep/85">
+            Actividades diseñadas para fomentar el espíritu de equipo, la destreza física y la autonomía en plena naturaleza, organizadas con horarios claros diferenciados para pequeños (9–11 años) y mayores (12–16 años).
+          </p>
+        </div>
+
+        <!-- 8 Actividades Propias de Campamento Militar -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12 reveal">
+          <!-- 01 Pista Americana -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forestDeep text-neonLime text-xs font-extrabold uppercase mb-4">01 · Destreza Física</span>
+              <h3 class="font-display font-bold text-2xl text-forestDeep uppercase leading-snug">
+                Pista Americana y Obstáculos
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Paso bajo redes de arrastre, equilibrio en troncos, muros de trepa adaptados y relevos de resistencia por escuadras.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-oliveMid">
+              🪖 Superación y trabajo en equipo
+            </div>
+          </div>
+
+          <!-- 02 Topografía y Brújula -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-brownDeep text-neonLime text-xs font-extrabold uppercase mb-4">02 · Navegación</span>
+              <h3 class="font-display font-bold text-2xl text-brownDeep uppercase leading-snug">
+                Topografía, Brújula y Rutas
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Lectura de mapas militares, curvas de nivel, cálculo de rumbos con brújula y marchas por los senderos de Benagéber.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold text-earthMid">🧭 Orientación real</span>
+              <a href="#mapa-3d" class="text-[11px] font-extrabold text-accent underline hover:text-accentHover">Descargar rutas ↓</a>
+            </div>
+          </div>
+
+          <!-- 03 Vivac y Cabuyería -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forestDeep text-neonLime text-xs font-extrabold uppercase mb-4">03 · Campaña</span>
+              <h3 class="font-display font-bold text-2xl text-forestDeep uppercase leading-snug">
+                Vivac, Refugios y Cabuyería
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Montaje de tiendas y vivacs tácticos con toldos, nudos de anclaje (as de guía, ballestrinque) y preparación de mochila.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-oliveMid">
+              ⛺ Autonomía en el bosque
+            </div>
+          </div>
+
+          <!-- 04 Camuflaje y Sigilo -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-brownDeep text-neonLime text-xs font-extrabold uppercase mb-4">04 · Reconocimiento</span>
+              <h3 class="font-display font-bold text-2xl text-brownDeep uppercase leading-snug">
+                Camuflaje Natural y Rastreo
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Técnicas de mimetización con vegetación, pintura facial ecológica, lectura de rastros y desplazamiento sigiloso.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-earthMid">
+              🌿 Observación y estrategia
+            </div>
+          </div>
+
+          <!-- 05 Orden Cerrado y Liderazgo -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-brownDeep text-neonLime text-xs font-extrabold uppercase mb-4">05 · Disciplina</span>
+              <h3 class="font-display font-bold text-2xl text-brownDeep uppercase leading-snug">
+                Orden Cerrado y Señales
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Formación matinal, desplazamiento coordinado por escuadras, código de señales manuales de montaña y rotación de jefe de grupo.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-earthMid">
+              🎖️ Compañerismo y respeto
+            </div>
+          </div>
+
+          <!-- 06 Primeros Auxilios y Evacuación -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forestDeep text-neonLime text-xs font-extrabold uppercase mb-4">06 · Sanidad</span>
+              <h3 class="font-display font-bold text-2xl text-forestDeep uppercase leading-snug">
+                Primeros Auxilios y Camilla
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Taller práctico de curas básicas, vendajes, construcción de camillas improvisadas con bordones y rescate en equipo.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-oliveMid">
+              ⛑️ Ayuda mutua y seguridad
+            </div>
+          </div>
+
+          <!-- 07 Tiro de Precisión y Puentes de Cuerda -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-brownDeep text-neonLime text-xs font-extrabold uppercase mb-4">07 · Precisión</span>
+              <h3 class="font-display font-bold text-2xl text-brownDeep uppercase leading-snug">
+                Tiro con Arco y Puente Cuerda
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Galería de tiro con arco deportivo para control de respiración y paso de puente tibetano de cuerdas con arnés y línea de vida.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-earthMid">
+              🏹 Concentración y equilibrio
+            </div>
+          </div>
+
+          <!-- 08 Operaciones Nocturnas y Piscina -->
+          <div class="rounded-3xl bg-cardWarm p-6 border border-earthMid/20 hover-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-forestDeep text-neonLime text-xs font-extrabold uppercase mb-4">08 · Noche y Agua</span>
+              <h3 class="font-display font-bold text-2xl text-forestDeep uppercase leading-snug">
+                Juegos Nocturnos y Piscina
+              </h3>
+              <p class="mt-2.5 text-sm text-brownDeep/85 leading-relaxed">
+                Misiones nocturnas a las 22:30 (captura la bandera, rescate de baliza luminosa) y baño diario con relevos acuáticos en piscina.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-earthMid/15 text-xs font-extrabold text-oliveMid">
+              🔦 Aventura diurna y nocturna
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner Descarga Rápida de Rutas Oficiales -->
+        <div class="max-w-4xl mx-auto mb-10 p-4 sm:p-5 rounded-3xl bg-forestDeep text-white border-2 border-neonLime/40 shadow-tactical flex flex-col sm:flex-row items-center justify-between gap-4 reveal">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-2xl bg-neonLime text-forestDeep flex items-center justify-center shrink-0 font-display font-bold text-lg">
+              GPX
+            </div>
+            <div>
+              <p class="font-display font-bold text-lg sm:text-xl uppercase text-neonLime leading-tight">
+                Tracks GPS Oficiales de Benagéber Disponibles
+              </p>
+              <p class="text-xs sm:text-sm text-white/85">
+                Descarga gratis las 3 rutas topográficas del campamento para tu reloj GPS o móvil.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button type="button" onclick="downloadAllRoutesGPX()" class="px-4 py-2.5 rounded-xl bg-accent hover:bg-accentHover text-white font-extrabold text-xs uppercase tracking-wide shadow-cta transition-colors">
+              ⬇ Descargar Rutas (GPX)
+            </button>
+            <a href="#mapa-3d" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-extrabold text-xs uppercase tracking-wide transition-colors">
+              Ver en Mapa 3D
+            </a>
+          </div>
+        </div>
+
+        <!-- Horarios del Campamento (Primer Día, Día Tipo y Jornada de Vivac) -->
+        <div class="max-w-4xl mx-auto bg-cardWarm rounded-3xl p-6 sm:p-10 border border-earthMid/25 shadow-tactical reveal">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-earthMid/15">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-accent">Organización y Turnos por Edad</span>
+              <h3 class="font-display font-bold text-3xl text-forestDeep uppercase mt-0.5">
+                Horarios Oficiales del Campamento
+              </h3>
+            </div>
+
+            <div class="inline-flex flex-wrap p-1.5 rounded-2xl bg-sandLight border border-earthMid/20 gap-1" role="tablist">
+              <button type="button" id="tab-base" onclick="switchSchedule('base')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-forestDeep text-white shadow-sm transition-all" role="tab" aria-selected="true">
+                Horario Diario Tipo
+              </button>
+              <button type="button" id="tab-primer-dia" onclick="switchSchedule('primer-dia')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold text-brownDeep/80 hover:text-forestDeep transition-all" role="tab" aria-selected="false">
+                Primer Día (Llegada)
+              </button>
+              <button type="button" id="tab-vivac" onclick="switchSchedule('vivac')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold text-brownDeep/80 hover:text-forestDeep transition-all" role="tab" aria-selected="false">
+                Jornada de Ruta y Vivac
+              </button>
+            </div>
+          </div>
+
+          <!-- 1. HORARIO DIARIO TIPO (Días 2 a 15) -->
+          <div id="schedule-base" class="mt-6 space-y-3">
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-neonLime font-display font-bold text-base shrink-0">08:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Se levantan · Toque de Diana y Revista de Orden</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/80">Despertar puntual a las 8:00, aseo personal y arreglo de literas o tiendas por escuadras.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-brownDeep text-white font-display font-bold text-base shrink-0">09:00</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Desayuno Completo y Formación Matinal</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/80">Desayuno equilibrado a las 9:00, izado y asignación de misiones del día por grupos de edad.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-accent text-white font-display font-bold text-base shrink-0">11:30</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Bloque de Actividades Militares, Deporte y Piscina</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/80">Inicio de actividades a las 11:30: pista americana, topografía con brújula, tiro con arco y baño en piscina.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90 border-l-4 border-oliveMid">
+              <span class="px-3 py-1 rounded-xl bg-oliveMid text-white font-display font-bold text-base shrink-0">13:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Comida Primer Turno — Los Pequeños (9, 10 y 11 años)</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/85">A la 13:00 comen los participantes de 9, 10 y 11 años con menú casero y supervisión directa de sus monitores.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75 border-l-4 border-brownDeep">
+              <span class="px-3 py-1 rounded-xl bg-brownDeep text-neonLime font-display font-bold text-base shrink-0">14:00</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Comida Segundo Turno — El Resto (12 a 16 años)</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/85">A las 14:00 entra al comedor el resto del campamento (escuadras de 12 a 16 años).</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-earthMid text-white font-display font-bold text-base shrink-0">14:45</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Descanso hasta las 17:00</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/80">Tiempo tranquilo de reposo a la sombra, juegos de mesa, lectura y recuperación hasta las 17:00.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-oliveMid text-white font-display font-bold text-base shrink-0">17:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Actividades de Tarde: Vivac, Camuflaje y Primeros Auxilios</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/80">Talleres prácticos de cabuyería, montaje de refugios, puente de cuerdas y duchas.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-accent text-white font-display font-bold text-base shrink-0">18:30</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Merienda para Todas las Escuadras</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/80">A las 18:30 (6 y media) merienda nutritiva e hidratación antes del último bloque vespertino.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75 border-l-4 border-oliveMid">
+              <span class="px-3 py-1 rounded-xl bg-oliveMid text-white font-display font-bold text-base shrink-0">20:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Cena Primer Turno — Los Pequeños (9, 10 y 11 años)</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/85">A las 20:00 (8 de la tarde) cenan los pequeños de 9, 10 y 11 años.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90 border-l-4 border-brownDeep">
+              <span class="px-3 py-1 rounded-xl bg-brownDeep text-neonLime font-display font-bold text-base shrink-0">21:00</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Cena Segundo Turno — Los Grandes (12 a 16 años)</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/85">A las 21:00 (9 de la noche) cenan los mayores de 12 a 16 años.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-neonLime font-display font-bold text-base shrink-0">22:30</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Juegos Nocturnos y Misiones de Sigilo</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/80">A las 22:30 comienzan los juegos nocturnos con linternas: rastreo, captura la bandera y orientación estelar.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-forestDeep text-white">
+              <span class="px-3 py-1 rounded-xl bg-neonLime text-forestDeep font-display font-bold text-base shrink-0">24:00</span>
+              <div>
+                <h4 class="font-extrabold text-neonLime text-sm sm:text-base">Toque de Silencio · Se Duermen Todos</h4>
+                <p class="text-xs sm:text-sm text-white/85">A las 24:00 (00:00) se apagan luces y se duermen todos los participantes bajo guardia nocturna de monitores.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. HORARIO PRIMER DÍA (LLEGADA E INSTALACIÓN) -->
+          <div id="schedule-primer-dia" class="hidden mt-6 space-y-3">
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75 border-l-4 border-accent">
+              <span class="px-3 py-1 rounded-xl bg-accent text-white font-display font-bold text-base shrink-0">11:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Recepción Oficial en Benagéber</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/85">Bienvenida de Carlos y el equipo de monitores a las familias sobre las 11:00, control médico y entrega de acreditaciones.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-neonLime font-display font-bold text-base shrink-0">11:30</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Descarga de Equipaje e Instalación en Literas o Tiendas</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/85">Descargan sus mochilas, conocen a su escuadra por edad y se instalan en su litera o zona de acampada.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-oliveMid text-white font-display font-bold text-base shrink-0">13:00 / 14:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Primera Comida en el Campamento</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/85">A las 13:00 comen los pequeños (9, 10 y 11 años) y a las 14:00 el resto (12 a 16 años), seguido de descanso hasta las 17:00.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-brownDeep text-white font-display font-bold text-base shrink-0">17:00</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Reconocimiento de las 10 Hectáreas y Merienda (18:30)</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/85">Recorrido por la pista deportiva, piscina y zonas de vivac; normas de convivencia y merienda a las 18:30.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-oliveMid text-white font-display font-bold text-base shrink-0">20:00 / 21:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Cenas por Turnos (20:00 Pequeños · 21:00 Grandes)</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/85">Cena de bienvenida dividida por edades antes de la primera actividad nocturna.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-forestDeep text-white">
+              <span class="px-3 py-1 rounded-xl bg-neonLime text-forestDeep font-display font-bold text-base shrink-0">22:30 – 24:00</span>
+              <div>
+                <h4 class="font-extrabold text-neonLime text-sm sm:text-base">Juegos Nocturnos de Bienvenida y Silencio a las 24:00</h4>
+                <p class="text-xs sm:text-sm text-white/85">A las 22:30 dinámicas nocturnas de cohesión de escuadra y a las 24:00 se duermen todos.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. HORARIO JORNADA DE RUTA Y VIVAC -->
+          <div id="schedule-vivac" class="hidden mt-6 space-y-3">
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-neonLime font-display font-bold text-base shrink-0">08:00 – 09:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Diana a las 8:00 y Desayuno a las 9:00</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/80">Revisión de cantimplora, calzado de montaña y mochila ligera antes de salir.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-accent text-white font-display font-bold text-base shrink-0">11:30</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Marcha Topográfica y Orientación en Benagéber</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/80">Seguimiento de ruta con mapa y brújula por grupos de edad con puntos de avituallamiento.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sageLight/75">
+              <span class="px-3 py-1 rounded-xl bg-oliveMid text-white font-display font-bold text-base shrink-0">13:00 / 14:00</span>
+              <div>
+                <h4 class="font-extrabold text-forestDeep text-sm sm:text-base">Comida de Campaña y Descanso hasta las 17:00</h4>
+                <p class="text-xs sm:text-sm text-forestDeep/80">A las 13:00 comen los pequeños (9–11 años), a las 14:00 el resto (12–16 años) y descanso a la sombra hasta las 17:00.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-sandLight/90">
+              <span class="px-3 py-1 rounded-xl bg-earthMid text-white font-display font-bold text-base shrink-0">17:00 – 18:30</span>
+              <div>
+                <h4 class="font-extrabold text-brownDeep text-sm sm:text-base">Montaje del Vivac y Merienda a las 18:30</h4>
+                <p class="text-xs sm:text-sm text-brownDeep/80">Instalación de tiendas y refugios en el pinar privado de 10 ha y merienda a las 18:30.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-forestDeep text-white">
+              <span class="px-3 py-1 rounded-xl bg-neonLime text-forestDeep font-display font-bold text-base shrink-0">20:00 – 24:00</span>
+              <div>
+                <h4 class="font-extrabold text-neonLime text-sm sm:text-base">Cenas (20:00 / 21:00), Juegos Nocturnos (22:30) y Silencio (24:00)</h4>
+                <p class="text-xs sm:text-sm text-white/85">Cena bajo las estrellas por turnos de edad, rastreo nocturno a las 22:30 y descanso total a las 24:00.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. MODALIDADES Y TARIFAS (15 DÍAS - FONDO CAMUFLAJE VERDE ACLARADO)   -->
+    <!-- ===================================================================== -->
+    <section id="tarifas" class="py-16 sm:py-24 bg-camo-green border-b border-oliveMid/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neonLime text-forestDeep text-xs font-extrabold uppercase tracking-wider mb-4 shadow-sm">
+            450 Plazas Totales · Estancia Completa de 15 Días
+          </div>
+          <h2 class="font-display font-bold text-4xl sm:text-5xl text-forestDeep uppercase leading-tight">
+            Turnos de <span class="text-accent">15 días</span> y modalidades de reserva
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-forestDeep/85">
+            Todas las estancias tienen una duración fija de <strong>15 días (14 noches)</strong> con pensión completa, actividades, seguro y supervisión profesional 24 horas.
+          </p>
+        </div>
+
+        <!-- Selector de 4 Turnos de 15 Días (Julio y Agosto) -->
+        <div class="max-w-5xl mx-auto mb-12 reveal">
+          <p class="text-center text-xs font-extrabold uppercase tracking-wider text-brownDeep mb-3">
+            Selecciona tu turno de 15 días (Julio y Agosto · 450 plazas repartidas):
+          </p>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5" id="shift-selector">
+            <button type="button" onclick="selectShift('Turno 1: 1 al 15 de Julio (15 días)', this)" class="shift-btn text-left p-4 rounded-2xl bg-forestDeep text-white border-2 border-forestDeep shadow-md transition-all">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-extrabold uppercase text-neonLime">Turno 1 · 15 Días</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-white/15">115 plazas</span>
+              </div>
+              <p class="font-display font-bold text-lg uppercase mt-1">1 al 15 de Julio</p>
+            </button>
+
+            <button type="button" onclick="selectShift('Turno 2: 16 al 30 de Julio (15 días)', this)" class="shift-btn text-left p-4 rounded-2xl bg-cardWarm text-forestDeep border-2 border-oliveMid/25 hover:border-oliveMid transition-all">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-extrabold uppercase text-oliveMid">Turno 2 · 15 Días</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-neonLime/45 text-forestDeep">115 plazas</span>
+              </div>
+              <p class="font-display font-bold text-lg uppercase mt-1">16 al 30 de Julio</p>
+            </button>
+
+            <button type="button" onclick="selectShift('Turno 3: 1 al 15 de Agosto (15 días)', this)" class="shift-btn text-left p-4 rounded-2xl bg-cardWarm text-forestDeep border-2 border-oliveMid/25 hover:border-oliveMid transition-all">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-extrabold uppercase text-oliveMid">Turno 3 · 15 Días</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-neonLime/45 text-forestDeep">110 plazas</span>
+              </div>
+              <p class="font-display font-bold text-lg uppercase mt-1">1 al 15 de Agosto</p>
+            </button>
+
+            <button type="button" onclick="selectShift('Turno 4: 16 al 30 de Agosto (15 días)', this)" class="shift-btn text-left p-4 rounded-2xl bg-cardWarm text-forestDeep border-2 border-oliveMid/25 hover:border-oliveMid transition-all">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-extrabold uppercase text-oliveMid">Turno 4 · 15 Días</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-neonLime/45 text-forestDeep">110 plazas</span>
+              </div>
+              <p class="font-display font-bold text-lg uppercase mt-1">16 al 30 de Agosto</p>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tarjetas Comparativas de Tarifas -->
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch reveal">
+          
+          <!-- OPCIÓN VIVAC — 800 € (15 días) -->
+          <div class="bg-cardWarm rounded-3xl p-7 sm:p-9 border-2 border-oliveMid/30 shadow-tactical hover-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-xl bg-earthSoft text-brownDeep text-xs font-extrabold uppercase tracking-wider">
+                  Espíritu Aventurero
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-sageLight text-forestDeep text-xs font-extrabold">
+                  15 Días Completos
+                </span>
+              </div>
+
+              <h3 class="font-display font-bold text-3xl sm:text-4xl text-forestDeep uppercase">
+                Opción Vivac
+              </h3>
+              <p class="text-sm text-forestDeep/80 mt-1">
+                Para jóvenes que quieren vivir los 15 días en auténtica acampada natural.
+              </p>
+
+              <div class="my-6 pb-6 border-b border-oliveMid/20 flex items-baseline gap-2">
+                <span class="font-display font-bold text-5xl sm:text-6xl text-forestDeep">800 €</span>
+                <span class="text-sm font-bold text-brownDeep">/ 15 días todo incluido</span>
+              </div>
+
+              <ul class="space-y-3.5 text-sm sm:text-base text-forestDeep/90">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-oliveMid shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Alojamiento en tienda de campaña</strong> en zona boscosa acotada</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-oliveMid shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Pensión completa</strong> (desayuno, almuerzo, comida, merienda y cena)</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-oliveMid shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Todas las <strong>actividades deportivas, rutas topográficas y talleres</strong></span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-oliveMid shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Acceso diario a <strong>piscina</strong>, duchas y aseos del recinto</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-oliveMid shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Supervisión 24h</strong> por monitores titulados y seguro incluido</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 pt-4">
+              <button type="button" onclick="selectModalityAndScroll('Opción Vivac — 800 € (15 días)')" class="w-full py-4 px-6 rounded-2xl bg-forestDeep hover:bg-oliveMid text-white font-extrabold text-base transition-all shadow-md flex items-center justify-center gap-2">
+                <span>Elegir Opción Vivac (800 €)</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- OPCIÓN COMPLETA CON CAMA — 1.400 € (15 días) -->
+          <div class="bg-cardWarm rounded-3xl p-7 sm:p-9 border-2 border-accent shadow-tactical hover-card relative flex flex-col justify-between">
+            <div class="absolute -top-4 right-6 px-4 py-1.5 rounded-full bg-accent text-white text-xs font-extrabold uppercase tracking-wider shadow-cta">
+              ★ Pack Todo Incluido
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-xl bg-neonLime text-forestDeep text-xs font-extrabold uppercase tracking-wider">
+                  Confort + Equipación
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-sageLight text-forestDeep text-xs font-extrabold">
+                  15 Días Completos
+                </span>
+              </div>
+
+              <h3 class="font-display font-bold text-3xl sm:text-4xl text-forestDeep uppercase">
+                Opción Completa con Cama
+              </h3>
+              <p class="text-sm text-forestDeep/80 mt-1">
+                Alojamiento interior en literas con el pack completo de equipación oficial.
+              </p>
+
+              <div class="my-6 pb-6 border-b border-oliveMid/20 flex items-baseline gap-2">
+                <span class="font-display font-bold text-5xl sm:text-6xl text-accent">1.400 €</span>
+                <span class="text-sm font-bold text-brownDeep">/ 15 días pack completo</span>
+              </div>
+
+              <ul class="space-y-3.5 text-sm sm:text-base text-forestDeep/90">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Alojamiento en literas</strong> en barracones ventilados con taquilla</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Pensión completa</strong> (desayuno, almuerzo, comida, merienda y cena)</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Pack completo todo incluido:</strong> 2 camisetas técnicas, gorra, cantimplora y brújula</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Acceso total</strong> a actividades, rutas, noche de vivac e instalaciones</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span><strong>Supervisión 24h</strong>, lavandería semanal y seguro integral</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 pt-4">
+              <button type="button" onclick="selectModalityAndScroll('Opción Completa con Cama — 1.400 € (15 días)')" class="w-full py-4 px-6 rounded-2xl bg-accent hover:bg-accentHover text-white font-extrabold text-base transition-all shadow-cta flex items-center justify-center gap-2">
+                <span>Elegir Completa con Cama (1.400 €)</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. CONTACTO E INFORMACIÓN VÍA CORREO (FONDO CAMUFLAJE MARRÓN ACLARADO) -->
+    <!-- ===================================================================== -->
+    <section id="contacto" class="py-16 sm:py-24 bg-camo-brown">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-start reveal">
+          
+          <!-- Información Directa -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-earthSoft text-brownDeep text-xs font-extrabold uppercase tracking-wider">
+              Pre-reserva e Información
+            </div>
+            <h2 class="font-display font-bold text-4xl sm:text-5xl text-brownDeep uppercase leading-tight">
+              Solicita plaza para los <span class="text-forestDeep">15 días de verano</span>
+            </h2>
+            <p class="text-base text-brownDeep/85 leading-relaxed">
+              Rellena el formulario con los datos de tu hijo o hija (9 a 16 años) y el turno de 15 días deseado. <strong>Carlos y su equipo</strong> te responderán por correo electrónico con el dossier completo y la confirmación de disponibilidad sobre las <strong>450 plazas</strong>.
+            </p>
+
+            <div class="p-5 rounded-3xl bg-cardWarm border border-earthMid/25 space-y-4">
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-2xl bg-forestDeep text-neonLime flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-extrabold uppercase text-earthMid">Correo electrónico oficial</p>
+                  <p class="text-sm sm:text-base font-extrabold text-forestDeep">info@campamentocastrizoyvivac.es</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-2xl bg-earthSoft text-brownDeep flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-extrabold uppercase text-earthMid">Sede del Campamento</p>
+                  <p class="text-sm font-extrabold text-brownDeep">Benagéber (Valencia) · Recinto 10 ha</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-sageLight border border-oliveMid/25 text-xs sm:text-sm text-forestDeep font-semibold">
+              <strong>Sin compromiso de pago:</strong> Al enviar este formulario preparamos tu consulta por correo electrónico para resolver dudas o bloquear plaza.
+            </div>
+          </div>
+
+          <!-- Formulario de Contacto -->
+          <div class="lg:col-span-7">
+            <div class="bg-cardWarm rounded-3xl p-6 sm:p-10 border border-earthMid/25 shadow-tactical">
+              <form id="contact-form" class="space-y-5" novalidate>
+                
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="tutor-name" class="block text-xs font-extrabold uppercase tracking-wider text-forestDeep mb-2">
+                      Nombre del padre, madre o tutor *
+                    </label>
+                    <input type="text" id="tutor-name" name="tutor-name" required placeholder="Ej. Laura Martínez"
+                      class="w-full px-4 py-3.5 rounded-xl bg-sageLight/65 border border-oliveMid/25 text-forestDeep placeholder-forestDeep/45 text-sm font-semibold focus:outline-none focus:border-accent focus:bg-white transition-colors" />
+                  </div>
+
+                  <div>
+                    <label for="tutor-email" class="block text-xs font-extrabold uppercase tracking-wider text-forestDeep mb-2">
+                      Correo electrónico *
+                    </label>
+                    <input type="email" id="tutor-email" name="tutor-email" required placeholder="familia@ejemplo.com"
+                      class="w-full px-4 py-3.5 rounded-xl bg-sageLight/65 border border-oliveMid/25 text-forestDeep placeholder-forestDeep/45 text-sm font-semibold focus:outline-none focus:border-accent focus:bg-white transition-colors" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="participant-age" class="block text-xs font-extrabold uppercase tracking-wider text-forestDeep mb-2">
+                      Edad del participante (9 a 16 años) *
+                    </label>
+                    <select id="participant-age" name="participant-age" required
+                      class="w-full px-4 py-3.5 rounded-xl bg-sageLight/65 border border-oliveMid/25 text-forestDeep text-sm font-bold focus:outline-none focus:border-accent focus:bg-white transition-colors">
+                      <option value="">Selecciona la edad...</option>
+                      <option value="9 años (Grupo Junior 9-12)">9 años (Grupo Junior 9–12)</option>
+                      <option value="10 años (Grupo Junior 9-12)">10 años (Grupo Junior 9–12)</option>
+                      <option value="11 años (Grupo Junior 9-12)">11 años (Grupo Junior 9–12)</option>
+                      <option value="12 años (Grupo Junior 9-12)">12 años (Grupo Junior 9–12)</option>
+                      <option value="13 años (Grupo Juvenil 13-16)">13 años (Grupo Juvenil 13–16)</option>
+                      <option value="14 años (Grupo Juvenil 13-16)">14 años (Grupo Juvenil 13–16)</option>
+                      <option value="15 años (Grupo Juvenil 13-16)">15 años (Grupo Juvenil 13–16)</option>
+                      <option value="16 años (Grupo Juvenil 13-16)">16 años (Grupo Juvenil 13–16)</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="modality" class="block text-xs font-extrabold uppercase tracking-wider text-forestDeep mb-2">
+                      Modalidad de interés (15 días) *
+                    </label>
+                    <select id="modality" name="modality" required
+                      class="w-full px-4 py-3.5 rounded-xl bg-sageLight/65 border border-oliveMid/25 text-forestDeep text-sm font-bold focus:outline-none focus:border-accent focus:bg-white transition-colors">
+                      <option value="Opción Vivac — 800 € (15 días)">Opción Vivac — 800 € (15 días)</option>
+                      <option value="Opción Completa con Cama — 1.400 € (15 días)" selected>Opción Completa con Cama — 1.400 € (15 días)</option>
+                      <option value="Información general">Información general</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="preferred-shift" class="block text-xs font-extrabold uppercase tracking-wider text-forestDeep mb-2">
+                    Turno de 15 días preferido
+                  </label>
+                  <select id="preferred-shift" name="preferred-shift"
+                    class="w-full px-4 py-3.5 rounded-xl bg-sageLight/65 border border-oliveMid/25 text-forestDeep text-sm font-bold focus:outline-none focus:border-accent focus:bg-white transition-colors">
+                    <option value="Turno 1: 1 al 15 de Julio (15 días)">Turno 1: 1 al 15 de Julio (15 días)</option>
+                    <option value="Turno 2: 16 al 30 de Julio (15 días)">Turno 2: 16 al 30 de Julio (15 días)</option>
+                    <option value="Turno 3: 1 al 15 de Agosto (15 días)">Turno 3: 1 al 15 de Agosto (15 días)</option>
+                    <option value="Turno 4: 16 al 30 de Agosto (15 días)">Turno 4: 16 al 30 de Agosto (15 días)</option>
+                    <option value="Por determinar / Flexible">Por determinar / Flexible</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-extrabold uppercase tracking-wider text-forestDeep mb-2">
+                    Consulta o detalles adicionales *
+                  </label>
+                  <textarea id="message" name="message" rows="4" required placeholder="Indícanos si acude con amigos o hermanos, alergias alimentarias o cualquier pregunta para Carlos..."
+                    class="w-full px-4 py-3.5 rounded-xl bg-sageLight/65 border border-oliveMid/25 text-forestDeep placeholder-forestDeep/45 text-sm font-semibold focus:outline-none focus:border-accent focus:bg-white transition-colors"></textarea>
+                </div>
+
+                <div id="form-error" class="hidden p-4 rounded-2xl bg-red-50 border border-red-300 text-red-900 text-sm font-bold">
+                  Por favor, completa todos los campos obligatorios e introduce un correo electrónico válido.
+                </div>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-accent hover:bg-accentHover text-white font-extrabold text-base shadow-cta transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  <span>Preparar y Enviar Solicitud por Correo</span>
+                </button>
+              </form>
+
+              <!-- Confirmación Visual tras Envío -->
+              <div id="form-confirmation" class="hidden space-y-5">
+                <div class="p-6 rounded-2xl bg-sageLight border-2 border-forestDeep/25">
+                  <div class="flex items-center gap-3 mb-3">
+                    <div class="w-10 h-10 rounded-full bg-forestDeep text-neonLime flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 class="font-display font-bold text-2xl text-forestDeep uppercase">¡Correo Listo para Enviar!</h3>
+                      <p class="text-xs font-bold text-oliveMid">Revisa el resumen de tu pre-reserva de 15 días</p>
+                    </div>
+                  </div>
+                  
+                  <div id="confirmation-summary" class="text-sm text-forestDeep space-y-1.5 bg-cardWarm p-4 rounded-xl border border-oliveMid/20"></div>
+
+                  <p class="mt-4 text-xs sm:text-sm text-forestDeep/85 leading-relaxed">
+                    Pulsa el botón inferior para abrir tu gestor de correo electrónico con el mensaje ya redactado para <strong>Carlos</strong>.
+                  </p>
+
+                  <div class="mt-5 flex flex-col sm:flex-row gap-3">
+                    <a id="mailto-link" href="#" class="flex-1 py-3.5 px-5 rounded-xl bg-accent hover:bg-accentHover text-white font-extrabold text-sm text-center shadow-cta transition-all">
+                      Abrir mi Correo y Enviar Ahora
+                    </a>
+                    <button type="button" onclick="resetContactForm()" class="py-3.5 px-5 rounded-xl bg-cardWarm hover:bg-sandLight text-forestDeep font-extrabold text-sm border border-oliveMid/25 transition-colors">
+                      Editar Datos
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 8. PIE DE PÁGINA (FOOTER)                                             -->
+  <!-- ===================================================================== -->
+  <footer class="bg-forestDeep text-cardWarm pt-14 pb-10 border-t-4 border-neonLime">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+        
+        <div class="md:col-span-5 space-y-4">
+          <a href="#inicio" class="inline-flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-oliveMid flex items-center justify-center border border-neonLime/40">
+              <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 34L17 15L25 27L31 19L42 34H6Z" fill="#162D1E" stroke="#B8F226" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M16 34L24 21L32 34H16Z" fill="#FF5E1A"/>
+                <path d="M24 21L24 34" stroke="#F7F4ED" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M18.5 10.5L24 6L29.5 10.5" stroke="#B8F226" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20.5 14.5L24 11.5L27.5 14.5" stroke="#F7F4ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="font-display font-bold text-2xl tracking-tight text-white uppercase block leading-none">
+                CASTRIZO <span class="text-neonLime">&amp;</span> VIVAC
+              </span>
+              <span class="text-xs text-white/75 font-semibold">Turnos de 15 Días · 9 a 16 años · 450 Plazas</span>
+            </div>
+          </a>
+          <p class="text-sm text-white/75 leading-relaxed max-w-md">
+            Campamento de verano de estilo militar, naturaleza y deporte en un recinto privado de 10 hectáreas en Benagéber (Valencia), dirigido por Carlos.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-display font-bold text-lg uppercase text-neonLime tracking-wider">Secciones</h4>
+          <ul class="space-y-2 text-sm text-white/80 font-medium">
+            <li><a href="#proyecto" class="hover:text-neonLime transition-colors">El Proyecto y Carlos</a></li>
+            <li><a href="#instalaciones" class="hover:text-neonLime transition-colors">Instalaciones (10 ha)</a></li>
+            <li><a href="#mapa-3d" class="hover:text-neonLime transition-colors">Mapa Topográfico 3D</a></li>
+            <li><a href="#actividades" class="hover:text-neonLime transition-colors">Actividades y Horario</a></li>
+            <li><a href="#tarifas" class="hover:text-neonLime transition-colors">Tarifas (15 Días)</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-display font-bold text-lg uppercase text-neonLime tracking-wider">Ubicación y Correo</h4>
+          <p class="text-sm text-white/80">
+            <strong>Campamento Castrizo y Vivac</strong><br />
+            Benagéber, 46173 · Valencia (España)
+          </p>
+          <p class="text-sm text-white/80">
+            Email: <a href="#contacto" class="text-neonLime underline hover:text-white">info@campamentocastrizoyvivac.es</a>
+          </p>
+          <div class="pt-1">
+            <a href="#contacto" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent hover:bg-accentHover text-white text-xs font-extrabold uppercase tracking-wider transition-colors">
+              Solicitar Plaza (15 Días)
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+        <p>© 2026 Campamento Castrizo y Vivac · Dirigido por Carlos. Todos los derechos reservados.</p>
+        <button type="button" onclick="toggleLegalModal()" class="text-white/90 hover:text-neonLime underline font-bold focus:outline-none">
+          Aviso Legal y Protección de Datos
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL DE AVISO LEGAL                                                  -->
+  <!-- ===================================================================== -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-forestDeep/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+    <div class="bg-cardWarm rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border-2 border-oliveMid/30 max-h-[85vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-oliveMid/20">
+        <h3 id="legal-title" class="font-display font-bold text-2xl sm:text-3xl text-forestDeep uppercase">
+          Aviso Legal y Privacidad
+        </h3>
+        <button type="button" onclick="toggleLegalModal()" class="p-2 rounded-xl bg-sageLight hover:bg-oliveSoft text-forestDeep" aria-label="Cerrar aviso legal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="mt-4 space-y-3 text-sm text-forestDeep/85 leading-relaxed">
+        <p>
+          <strong>1. Titularidad:</strong> Sitio web informativo del proyecto <em>Campamento Castrizo y Vivac</em>, ubicado en Benagéber (Valencia) y dirigido por Carlos.
+        </p>
+        <p>
+          <strong>2. Turnos y Tarifas:</strong> Las estancias tienen una duración fija de 15 días durante los meses de julio y agosto, con un aforo máximo total de 450 plazas entre las modalidades Vivac (800 €) y Completa con Cama (1.400 €).
+        </p>
+        <p>
+          <strong>3. Protección de Datos (RGPD):</strong> Los datos introducidos en el formulario de contacto se emplean exclusivamente para gestionar la consulta o pre-reserva por correo electrónico, sin cesión a terceros.
+        </p>
+        <p>
+          <strong>4. Normativa Juvenil:</strong> Todas las actividades cumplen la normativa vigente de ocio educativo juvenil en la Comunidad Valenciana, con seguro de responsabilidad civil, seguro de accidentes y monitores titulados.
+        </p>
+      </div>
+      <div class="mt-6 text-right">
+        <button type="button" onclick="toggleLegalModal()" class="px-6 py-2.5 rounded-xl bg-forestDeep text-white font-extrabold text-sm hover:bg-oliveMid transition-colors">
+          Entendido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: MAPA TOPOGRÁFICO 3D, DESCARGA GPX/GEOJSON E INTERACCIÓN   -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // A. DATOS REALES DE RUTAS TOPOGRÁFICAS EN BENAGÉBER (CON ELEVACIÓN)
+    // -----------------------------------------------------------------------
+    const CAMP_CENTER = [-1.1003, 39.7089]; // Benagéber, Valencia
+
+    const BENAGEBER_ROUTES = [
+      {
+        id: 'ruta-embalse-benageber',
+        name: 'Senda del Embalse y Mirador de Benagéber',
+        level: 'Nivel Medio',
+        distance: '6,4 km',
+        elevationGain: '+215 m',
+        duration: '2h 15m',
+        altRange: '545m — 760m',
+        description: 'Recorrido panorámico bordeando las laderas del embalse de Benagéber con puntos de lectura topográfica y balizas de brújula.',
+        profile: [555, 580, 625, 690, 760, 735, 680, 610, 565, 555],
+        // Coordenadas [lng, lat, elev] en el entorno real de Benagéber
+        coordinates: [
+          [-1.1003, 39.7089, 555],
+          [-1.1038, 39.7115, 580],
+          [-1.1079, 39.7146, 625],
+          [-1.1124, 39.7172, 690],
+          [-1.1165, 39.7150, 760],
+          [-1.1142, 39.7108, 735],
+          [-1.1098, 39.7074, 680],
+          [-1.1051, 39.7062, 610],
+          [-1.1020, 39.7076, 565],
+          [-1.1003, 39.7089, 555]
+        ],
+        waypoints: [
+          { name: 'Base Campamento (10 ha)', coords: [-1.1003, 39.7089], elev: 555 },
+          { name: 'Mirador del Embalse', coords: [-1.1165, 39.7150], elev: 760 },
+          { name: 'Collado de los Pinos', coords: [-1.1098, 39.7074], elev: 680 }
+        ]
+      },
+      {
+        id: 'travesia-alto-turia',
+        name: 'Travesía Topográfica Alto Turia y Barranco',
+        level: 'Nivel Avanzado',
+        distance: '11,8 km',
+        elevationGain: '+440 m',
+        duration: '4h 10m',
+        altRange: '550m — 825m',
+        description: 'Marcha de resistencia y orientación avanzada por cordales montañosos del Alto Turia, ideal para escuadras de 13 a 16 años.',
+        profile: [555, 610, 685, 750, 825, 790, 740, 695, 620, 555],
+        coordinates: [
+          [-1.1003, 39.7089, 555],
+          [-1.0955, 39.7124, 610],
+          [-1.0902, 39.7168, 685],
+          [-1.0848, 39.7205, 750],
+          [-1.0885, 39.7252, 825],
+          [-1.0960, 39.7240, 790],
+          [-1.1025, 39.7201, 740],
+          [-1.1058, 39.7155, 695],
+          [-1.1030, 39.7118, 620],
+          [-1.1003, 39.7089, 555]
+        ],
+        waypoints: [
+          { name: 'Base Campamento (10 ha)', coords: [-1.1003, 39.7089], elev: 555 },
+          { name: 'Cota Máxima Alto Turia (825m)', coords: [-1.0885, 39.7252], elev: 825 },
+          { name: 'Paso del Barranco Norte', coords: [-1.1025, 39.7201], elev: 740 }
+        ]
+      },
+      {
+        id: 'circuito-orientacion-vivac',
+        name: 'Circuito Orientación, Brújula y Vivac',
+        level: 'Iniciación (9–12 años)',
+        distance: '4,5 km',
+        elevationGain: '+160 m',
+        duration: '1h 45m',
+        altRange: '550m — 675m',
+        description: 'Circuito didáctico alrededor de las 10 hectáreas del campamento con 6 balizas ocultas para prácticas de rumbo y vivac.',
+        profile: [555, 575, 605, 645, 675, 650, 615, 580, 555],
+        coordinates: [
+          [-1.1003, 39.7089, 555],
+          [-1.0972, 39.7068, 575],
+          [-1.0940, 39.7045, 605],
+          [-1.0968, 39.7018, 645],
+          [-1.1015, 39.7012, 675],
+          [-1.1052, 39.7034, 650],
+          [-1.1045, 39.7061, 615],
+          [-1.1022, 39.7078, 580],
+          [-1.1003, 39.7089, 555]
+        ],
+        waypoints: [
+          { name: 'Base Campamento (10 ha)', coords: [-1.1003, 39.7089], elev: 555 },
+          { name: 'Zona Vivac Bosque Sur', coords: [-1.1015, 39.7012], elev: 675 },
+          { name: 'Baliza Brújula nº 4', coords: [-1.0940, 39.7045], elev: 605 }
+        ]
+      }
+    ];
+
+    // Curvas de nivel topográficas GeoJSON para el entorno de Benagéber (cotas 550m a 825m)
+    const CONTOUR_LINES_GEOJSON = {
+      type: 'FeatureCollection',
+      features: [
+        {
+          type: 'Feature',
+          properties: { elev: '575 m', major: false },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.112, 39.704], [-1.106, 39.706], [-1.101, 39.708], [-1.096, 39.710], [-1.091, 39.713]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '600 m', major: true },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.116, 39.706], [-1.109, 39.708], [-1.102, 39.711], [-1.095, 39.714], [-1.088, 39.717]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '650 m', major: false },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.119, 39.709], [-1.112, 39.712], [-1.104, 39.715], [-1.096, 39.718], [-1.087, 39.721]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '700 m', major: true },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.121, 39.712], [-1.114, 39.715], [-1.106, 39.718], [-1.097, 39.721], [-1.086, 39.724]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '750 m', major: false },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.120, 39.715], [-1.115, 39.717], [-1.107, 39.721], [-1.098, 39.724], [-1.088, 39.726]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '800 m', major: true },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.096, 39.723], [-1.091, 39.725], [-1.087, 39.726], [-1.084, 39.724]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '625 m', major: false },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.108, 39.702], [-1.102, 39.701], [-1.096, 39.702], [-1.092, 39.705]]
+          }
+        },
+        {
+          type: 'Feature',
+          properties: { elev: '675 m', major: true },
+          geometry: {
+            type: 'LineString',
+            coordinates: [[-1.107, 39.699], [-1.101, 39.698], [-1.095, 39.700], [-1.091, 39.703]]
+          }
+        }
+      ]
+    };
+
+    // Perímetro aproximado de las 10 hectáreas privadas en Benagéber
+    const CAMP_PERIMETER_GEOJSON = {
+      type: 'FeatureCollection',
+      features: [
+        {
+          type: 'Feature',
+          properties: { name: 'Recinto Privado 10 ha' },
+          geometry: {
+            type: 'Polygon',
+            coordinates: [[
+              [-1.1024, 39.7102],
+              [-1.0982, 39.7102],
+              [-1.0982, 39.7076],
+              [-1.1024, 39.7076],
+              [-1.1024, 39.7102]
+            ]]
+          }
+        }
+      ]
+    };
+
+    let map3D = null;
+    let canvasEngine = null;
+    let currentRouteIndex = 0;
+    let isOrbiting = false;
+    let orbitAnimId = null;
+    let currentExaggeration = 1.75;
+    let contoursVisible = true;
+
+    // -----------------------------------------------------------------------
+    // B. DETECCIÓN SEGURA DE WEBGL + INICIALIZACIÓN MAPA TOPOGRÁFICO 3D
+    // -----------------------------------------------------------------------
+    function isWebGLAvailable() {
+      try {
+        const testCanvas = document.createElement('canvas');
+        testCanvas.addEventListener('webglcontextcreationerror', (e) => {
+          e.preventDefault();
+        }, false);
+        const gl =
+          testCanvas.getContext('webgl2', { failIfMajorPerformanceCaveat: false }) ||
+          testCanvas.getContext('webgl', { failIfMajorPerformanceCaveat: false }) ||
+          testCanvas.getContext('experimental-webgl', { failIfMajorPerformanceCaveat: false });
+        if (!gl) return false;
+        const loseExt = gl.getExtension('WEBGL_lose_context');
+        if (loseExt) loseExt.loseContext();
+        return true;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    function initTopographic3DMap() {
+      const container = document.getElementById('benageber-3d-map');
+      if (!container) return;
+
+      // Renderizar perfil de elevación inicial siempre
+      renderElevationProfile(BENAGEBER_ROUTES[0]);
+
+      // Si WebGL no está disponible (ej. entornos sin aceleración GPU o sandbox),
+      // activar directamente el motor topográfico 3D interactivo en Canvas 2D sin errores.
+      if (typeof maplibregl === 'undefined' || !isWebGLAvailable()) {
+        initCanvasTopographic3DEngine(container);
+        return;
+      }
+
+      try {
+        map3D = new maplibregl.Map({
+          container: 'benageber-3d-map',
+          center: CAMP_CENTER,
+          zoom: 13.6,
+          pitch: 58,
+          bearing: -22,
+          maxPitch: 80,
+          antialias: false,
+          failIfMajorPerformanceCaveat: false,
+          style: {
+            version: 8,
+            glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
+            sources: {
+              'opentopomap': {
+                type: 'raster',
+                tiles: ['https://a.tile.opentopomap.org/{z}/{x}/{y}.png'],
+                tileSize: 256,
+                attribution: '© OpenTopoMap (CC-BY-SA) · © OpenStreetMap'
+              },
+              'terrain-dem': {
+                type: 'raster-dem',
+                tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],
+                encoding: 'terrarium',
+                tileSize: 256,
+                maxzoom: 15
+              },
+              'hillshade-dem': {
+                type: 'raster-dem',
+                tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],
+                encoding: 'terrarium',
+                tileSize: 256,
+                maxzoom: 15
+              }
+            },
+            layers: [
+              {
+                id: 'topo-base-layer',
+                type: 'raster',
+                source: 'opentopomap',
+                paint: {
+                  'raster-opacity': 0.94,
+                  'raster-saturation': 0.1
+                }
+              },
+              {
+                id: 'terrain-hillshade',
+                type: 'hillshade',
+                source: 'hillshade-dem',
+                paint: {
+                  'hillshade-exaggeration': 0.45,
+                  'hillshade-shadow-color': '#162D1E',
+                  'hillshade-highlight-color': '#F7F4ED'
+                }
+              }
+            ],
+            terrain: {
+              source: 'terrain-dem',
+              exaggeration: currentExaggeration
+            },
+            sky: {
+              'sky-color': '#D3DEC9',
+              'sky-horizon-blend': 0.45,
+              'horizon-color': '#F7F4ED',
+              'horizon-fog-blend': 0.5,
+              'fog-color': '#E2E9DD',
+              'fog-ground-blend': 0.35
+            }
+          }
+        });
+
+        map3D.on('error', (err) => {
+          if (err && err.error && /webgl/i.test(String(err.error.message || ''))) {
+            try { map3D.remove(); } catch (_) {}
+            map3D = null;
+            initCanvasTopographic3DEngine(container);
+          }
+        });
+
+        map3D.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-right');
+        map3D.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: 'metric' }), 'bottom-right');
+
+        map3D.on('load', () => {
+          const badge = document.getElementById('render-engine-badge');
+          if (badge) badge.textContent = 'WebGL 3D';
+
+          map3D.addSource('camp-perimeter', {
+            type: 'geojson',
+            data: CAMP_PERIMETER_GEOJSON
+          });
+
+          map3D.addLayer({
+            id: 'camp-perimeter-fill',
+            type: 'fill',
+            source: 'camp-perimeter',
+            paint: {
+              'fill-color': '#B8F226',
+              'fill-opacity': 0.28
+            }
+          });
+
+          map3D.addLayer({
+            id: 'camp-perimeter-outline',
+            type: 'line',
+            source: 'camp-perimeter',
+            paint: {
+              'line-color': '#162D1E',
+              'line-width': 2.5
+            }
+          });
+
+          map3D.addSource('contour-lines', {
+            type: 'geojson',
+            data: CONTOUR_LINES_GEOJSON
+          });
+
+          map3D.addLayer({
+            id: 'contour-lines-layer',
+            type: 'line',
+            source: 'contour-lines',
+            paint: {
+              'line-color': '#5C4028',
+              'line-width': ['case', ['get', 'major'], 2, 1.1],
+              'line-dasharray': [3, 2],
+              'line-opacity': 0.85
+            }
+          });
+
+          map3D.addLayer({
+            id: 'contour-labels-layer',
+            type: 'symbol',
+            source: 'contour-lines',
+            layout: {
+              'symbol-placement': 'line',
+              'text-field': ['get', 'elev'],
+              'text-size': 11,
+              'text-font': ['Open Sans Bold', 'Arial Unicode MS Bold']
+            },
+            paint: {
+              'text-color': '#3D2B1F',
+              'text-halo-color': '#F7F4ED',
+              'text-halo-width': 2
+            }
+          });
+
+          map3D.addSource('active-route', {
+            type: 'geojson',
+            data: buildRouteGeoJSON(BENAGEBER_ROUTES[0])
+          });
+
+          map3D.addLayer({
+            id: 'active-route-casing',
+            type: 'line',
+            source: 'active-route',
+            paint: {
+              'line-color': '#162D1E',
+              'line-width': 7,
+              'line-opacity': 0.85
+            }
+          });
+
+          map3D.addLayer({
+            id: 'active-route-line',
+            type: 'line',
+            source: 'active-route',
+            paint: {
+              'line-color': '#FF5E1A',
+              'line-width': 4
+            }
+          });
+
+          map3D.addSource('active-waypoints', {
+            type: 'geojson',
+            data: buildWaypointsGeoJSON(BENAGEBER_ROUTES[0])
+          });
+
+          map3D.addLayer({
+            id: 'active-waypoints-circle',
+            type: 'circle',
+            source: 'active-waypoints',
+            paint: {
+              'circle-radius': 6.5,
+              'circle-color': '#B8F226',
+              'circle-stroke-color': '#162D1E',
+              'circle-stroke-width': 2.2
+            }
+          });
+
+          map3D.on('click', 'active-waypoints-circle', (e) => {
+            const feature = e.features[0];
+            const coords = feature.geometry.coordinates.slice();
+            const { name, elev } = feature.properties;
+            new maplibregl.Popup({ offset: 12 })
+              .setLngLat(coords)
+              .setHTML(`
+                <div class="text-xs">
+                  <p class="font-extrabold text-forestDeep uppercase">${name}</p>
+                  <p class="text-brownDeep font-semibold mt-0.5">Altitud: <strong>${elev} msnm</strong></p>
+                </div>
+              `)
+              .addTo(map3D);
+          });
+
+          map3D.on('mouseenter', 'active-waypoints-circle', () => {
+            map3D.getCanvas().style.cursor = 'pointer';
+          });
+          map3D.on('mouseleave', 'active-waypoints-circle', () => {
+            map3D.getCanvas().style.cursor = '';
+          });
+        });
+      } catch (err) {
+        map3D = null;
+        initCanvasTopographic3DEngine(container);
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // B2. MOTOR TOPOGRÁFICO 3D INTERACTIVO EN CANVAS 2D (SIN DEPENDENCIA WEBGL)
+    // -----------------------------------------------------------------------
+    function initCanvasTopographic3DEngine(container) {
+      const badge = document.getElementById('render-engine-badge');
+      if (badge) badge.textContent = 'Relieve 3D';
+
+      container.innerHTML = '';
+      const canvas = document.createElement('canvas');
+      canvas.style.display = 'block';
+      canvas.style.width = '100%';
+      canvas.style.height = '100%';
+      canvas.style.cursor = 'grab';
+      container.appendChild(canvas);
+
+      // Controles flotantes de zoom y popup de waypoint
+      const zoomControls = document.createElement('div');
+      zoomControls.className = 'absolute top-3 right-3 z-10 flex flex-col gap-1.5';
+      zoomControls.innerHTML = `
+        <button type="button" id="c3d-zoom-in" class="w-9 h-9 rounded-xl bg-cardWarm/95 border border-oliveMid/30 text-forestDeep font-extrabold text-lg shadow-sm hover:bg-neonLime transition-colors" aria-label="Acercar">+</button>
+        <button type="button" id="c3d-zoom-out" class="w-9 h-9 rounded-xl bg-cardWarm/95 border border-oliveMid/30 text-forestDeep font-extrabold text-lg shadow-sm hover:bg-neonLime transition-colors" aria-label="Alejar">−</button>
+      `;
+      container.appendChild(zoomControls);
+
+      const scaleBar = document.createElement('div');
+      scaleBar.className = 'absolute bottom-3 right-3 z-10 px-2.5 py-1 rounded-lg bg-cardWarm/90 border border-oliveMid/25 text-[10px] font-extrabold text-forestDeep shadow-sm pointer-events-none';
+      scaleBar.textContent = 'Benagéber (Valencia) · Cota 545m–825m';
+      container.appendChild(scaleBar);
+
+      const wpPopup = document.createElement('div');
+      wpPopup.className = 'hidden absolute z-20 bg-cardWarm border-2 border-oliveMid rounded-xl px-3 py-2 shadow-lg text-xs pointer-events-none transition-all';
+      container.appendChild(wpPopup);
+
+      const ctx = canvas.getContext('2d');
+      const state = {
+        centerLng: CAMP_CENTER[0],
+        centerLat: CAMP_CENTER[1],
+        yaw: -22 * (Math.PI / 180),
+        pitch: 56 * (Math.PI / 180),
+        zoom: 1.0,
+        exaggeration: currentExaggeration,
+        contours: contoursVisible,
+        dragging: false,
+        lastX: 0,
+        lastY: 0,
+        screenWaypoints: [],
+        selectedWp: null
+      };
+
+      // Modelo digital de elevación (DEM) analítico de Benagéber (msnm)
+      function sampleBenageberElevation(lng, lat) {
+        const dx = (lng - CAMP_CENTER[0]) / 0.022;
+        const dy = (lat - CAMP_CENTER[1]) / 0.017;
+
+        // Base meseta campamento ~555m
+        let elev = 555;
+
+        // Embalse de Benagéber (depresión valle al suroeste/oeste)
+        const lakeDist = Math.hypot(dx + 0.72, dy + 0.15);
+        elev -= 42 * Math.exp(-(lakeDist * lakeDist) / 0.24);
+
+        // Cordal Alto Turia Noreste (hasta 825m)
+        const neRidge = Math.hypot(dx - 0.52, dy - 0.88);
+        elev += 268 * Math.exp(-(neRidge * neRidge) / 0.36);
+
+        // Mirador del Embalse Noroeste (hasta 760m)
+        const nwRidge = Math.hypot(dx + 0.74, dy - 0.36);
+        elev += 205 * Math.exp(-(nwRidge * nwRidge) / 0.22);
+
+        // Cerro Bosque Sur (hasta 675m)
+        const sHill = Math.hypot(dx - 0.05, dy + 0.46);
+        elev += 120 * Math.exp(-(sHill * sHill) / 0.18);
+
+        // Ondulación topográfica natural
+        elev += 14 * Math.sin(dx * 5.2) * Math.cos(dy * 4.8);
+
+        return Math.max(520, Math.min(840, elev));
+      }
+
+      // Proyección 3D isométrica/perspectiva con rotación yaw y tilt pitch
+      function projectPoint(lng, lat, elev, width, height) {
+        const scaleBase = Math.min(width, height) * 0.44 * state.zoom;
+        const nx = (lng - state.centerLng) / 0.020;
+        const ny = (lat - state.centerLat) / 0.0155;
+
+        const cosY = Math.cos(state.yaw);
+        const sinY = Math.sin(state.yaw);
+        const rx = nx * cosY - ny * sinY;
+        const ry = nx * sinY + ny * cosY;
+
+        const tiltFactor = Math.cos(state.pitch);
+        const elevFactor = Math.sin(state.pitch);
+        const normElev = ((elev - 540) / 285) * 0.46 * state.exaggeration;
+
+        const sx = width * 0.5 + rx * scaleBase;
+        const sy = height * 0.54 - ry * scaleBase * Math.max(0.28, tiltFactor) - normElev * scaleBase * elevFactor;
+
+        return { x: sx, y: sy };
+      }
+
+      function getHypsometricColor(elev, shade) {
+        // Agua del embalse de Benagéber (< 542m)
+        if (elev < 542) {
+          return `rgb(${Math.round(52 + shade * 14)}, ${Math.round(126 + shade * 18)}, ${Math.round(168 + shade * 20)})`;
+        }
+        // Tono hipsométrico verde oliva -> arena -> marrón cumbre
+        const t = Math.min(1, Math.max(0, (elev - 542) / 280));
+        let r, g, b;
+        if (t < 0.45) {
+          const k = t / 0.45;
+          r = 148 + k * (186 - 148);
+          g = 178 + k * (194 - 178);
+          b = 132 + k * (142 - 132);
+        } else {
+          const k = (t - 0.45) / 0.55;
+          r = 186 + k * (152 - 186);
+          g = 194 + k * (128 - 194);
+          b = 142 + k * (96 - 142);
+        }
+        const light = 0.84 + shade * 0.28;
+        return `rgb(${Math.min(255, Math.max(0, Math.round(r * light)))}, ${Math.min(255, Math.max(0, Math.round(g * light)))}, ${Math.min(255, Math.max(0, Math.round(b * light)))})`;
+      }
+
+      function renderScene() {
+        const rect = container.getBoundingClientRect();
+        const width = Math.max(300, Math.floor(rect.width));
+        const height = Math.max(360, Math.floor(rect.height));
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        if (canvas.width !== width * dpr || canvas.height !== height * dpr) {
+          canvas.width = width * dpr;
+          canvas.height = height * dpr;
+        }
+
+        ctx.save();
+        ctx.scale(dpr, dpr);
+
+        // Fondo cielo/atmósfera topográfica
+        const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
+        bgGrad.addColorStop(0, '#D3DEC9');
+        bgGrad.addColorStop(0.55, '#E2E9DD');
+        bgGrad.addColorStop(1, '#DFD3C2');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, width, height);
+
+        // 1. Malla 3D del terreno de Benagéber
+        const cols = 42;
+        const rows = 42;
+        const minLng = CAMP_CENTER[0] - 0.024;
+        const maxLng = CAMP_CENTER[0] + 0.024;
+        const minLat = CAMP_CENTER[1] - 0.0185;
+        const maxLat = CAMP_CENTER[1] + 0.0185;
+
+        const grid = [];
+        for (let r = 0; r <= rows; r++) {
+          const rowPts = [];
+          const lat = minLat + (r / rows) * (maxLat - minLat);
+          for (let c = 0; c <= cols; c++) {
+            const lng = minLng + (c / cols) * (maxLng - minLng);
+            const elev = sampleBenageberElevation(lng, lat);
+            const proj = projectPoint(lng, lat, elev, width, height);
+            rowPts.push({ lng, lat, elev, x: proj.x, y: proj.y });
+          }
+          grid.push(rowPts);
+        }
+
+        // Ordenar celdas de atrás hacia adelante (painter's algorithm) según rotación yaw
+        const cells = [];
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            const p00 = grid[r][c];
+            const p10 = grid[r][c + 1];
+            const p11 = grid[r + 1][c + 1];
+            const p01 = grid[r + 1][c];
+            const avgY = (p00.y + p10.y + p11.y + p01.y) * 0.25;
+            cells.push({ r, c, p00, p10, p11, p01, avgY });
+          }
+        }
+        cells.sort((a, b) => a.avgY - b.avgY);
+
+        for (let i = 0; i < cells.length; i++) {
+          const { p00, p10, p11, p01 } = cells[i];
+          const avgElev = (p00.elev + p10.elev + p11.elev + p01.elev) * 0.25;
+          const slopeX = (p10.elev - p00.elev) / 25;
+          const slopeY = (p01.elev - p00.elev) / 25;
+          const shade = Math.max(-0.8, Math.min(0.8, -slopeX * 0.65 + slopeY * 0.55));
+
+          ctx.beginPath();
+          ctx.moveTo(p00.x, p00.y);
+          ctx.lineTo(p10.x, p10.y);
+          ctx.lineTo(p11.x, p11.y);
+          ctx.lineTo(p01.x, p01.y);
+          ctx.closePath();
+
+          ctx.fillStyle = getHypsometricColor(avgElev, shade);
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(22, 45, 30, 0.06)';
+          ctx.lineWidth = 0.5;
+          ctx.stroke();
+        }
+
+        // Etiqueta Embalse de Benagéber
+        const lakePos = projectPoint(-1.115, 39.706, 535, width, height);
+        ctx.font = '700 10px "Plus Jakarta Sans", sans-serif';
+        ctx.fillStyle = '#1E4E6E';
+        ctx.fillText('EMBALSE DE BENAGÉBER', lakePos.x - 52, lakePos.y);
+
+        // 2. Curvas de Nivel Topográficas (Marching Squares sobre la malla DEM)
+        if (state.contours) {
+          const levels = [550, 575, 600, 625, 650, 675, 700, 750, 800];
+          levels.forEach((level) => {
+            const isMajor = level % 100 === 0 || level === 675;
+            ctx.beginPath();
+            ctx.strokeStyle = isMajor ? 'rgba(61, 43, 31, 0.78)' : 'rgba(92, 64, 40, 0.48)';
+            ctx.lineWidth = isMajor ? 1.6 : 0.95;
+            ctx.setLineDash(isMajor ? [] : [3, 2]);
+
+            let labelCandidate = null;
+
+            for (let r = 0; r < rows; r++) {
+              for (let c = 0; c < cols; c++) {
+                const pts = [grid[r][c], grid[r][c + 1], grid[r + 1][c + 1], grid[r + 1][c]];
+                const cross = [];
+                for (let e = 0; e < 4; e++) {
+                  const a = pts[e];
+                  const b = pts[(e + 1) % 4];
+                  if ((a.elev <= level && b.elev > level) || (b.elev <= level && a.elev > level)) {
+                    const t = (level - a.elev) / (b.elev - a.elev);
+                    cross.push({
+                      x: a.x + t * (b.x - a.x),
+                      y: a.y + t * (b.y - a.y)
+                    });
+                  }
+                }
+                if (cross.length >= 2) {
+                  ctx.moveTo(cross[0].x, cross[0].y);
+                  ctx.lineTo(cross[1].x, cross[1].y);
+                  if (isMajor && !labelCandidate && r > 8 && r < rows - 8 && c > 8 && c < cols - 8) {
+                    labelCandidate = cross[0];
+                  }
+                }
+              }
+            }
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            if (isMajor && labelCandidate) {
+              ctx.font = '800 10px "Plus Jakarta Sans", sans-serif';
+              const tag = `${level} m`;
+              const tw = ctx.measureText(tag).width;
+              ctx.fillStyle = 'rgba(247, 244, 237, 0.88)';
+              ctx.fillRect(labelCandidate.x - 3, labelCandidate.y - 9, tw + 6, 13);
+              ctx.fillStyle = '#3D2B1F';
+              ctx.fillText(tag, labelCandidate.x, labelCandidate.y + 1);
+            }
+          });
+        }
+
+        // 3. Perímetro Privado de 10 Hectáreas (Campamento Base)
+        const campPoly = CAMP_PERIMETER_GEOJSON.features[0].geometry.coordinates[0];
+        ctx.beginPath();
+        campPoly.forEach((coord, idx) => {
+          const elev = sampleBenageberElevation(coord[0], coord[1]) + 3;
+          const p = projectPoint(coord[0], coord[1], elev, width, height);
+          if (idx === 0) ctx.moveTo(p.x, p.y);
+          else ctx.lineTo(p.x, p.y);
+        });
+        ctx.closePath();
+        ctx.fillStyle = 'rgba(184, 242, 38, 0.36)';
+        ctx.fill();
+        ctx.strokeStyle = '#162D1E';
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+
+        // 4. Trazado 3D de la Ruta Activa
+        const activeRoute = BENAGEBER_ROUTES[currentRouteIndex];
+        const routePts = activeRoute.coordinates.map((c) => {
+          const terrainH = Math.max(c[2], sampleBenageberElevation(c[0], c[1])) + 4;
+          return projectPoint(c[0], c[1], terrainH, width, height);
+        });
+
+        if (routePts.length > 1) {
+          // Casing oscuro
+          ctx.beginPath();
+          routePts.forEach((p, idx) => (idx === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+          ctx.strokeStyle = '#162D1E';
+          ctx.lineWidth = 6.5;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.stroke();
+
+          // Línea principal naranja energético
+          ctx.beginPath();
+          routePts.forEach((p, idx) => (idx === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+          ctx.strokeStyle = '#FF5E1A';
+          ctx.lineWidth = 3.6;
+          ctx.stroke();
+        }
+
+        // 5. Waypoints Interactivos sobre el Relieve 3D
+        state.screenWaypoints = activeRoute.waypoints.map((wp) => {
+          const terrainH = Math.max(wp.elev, sampleBenageberElevation(wp.coords[0], wp.coords[1])) + 6;
+          const p = projectPoint(wp.coords[0], wp.coords[1], terrainH, width, height);
+          return { ...wp, x: p.x, y: p.y };
+        });
+
+        state.screenWaypoints.forEach((wp, idx) => {
+          // Poste vertical táctico
+          ctx.beginPath();
+          ctx.moveTo(wp.x, wp.y);
+          ctx.lineTo(wp.x, wp.y - 16);
+          ctx.strokeStyle = '#162D1E';
+          ctx.lineWidth = 2.2;
+          ctx.stroke();
+
+          // Marcador circular
+          ctx.beginPath();
+          ctx.arc(wp.x, wp.y - 18, 6.5, 0, Math.PI * 2);
+          ctx.fillStyle = idx === 0 ? '#B8F226' : '#FF5E1A';
+          ctx.fill();
+          ctx.strokeStyle = '#162D1E';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          // Etiqueta compacta
+          ctx.font = '800 10px "Plus Jakarta Sans", sans-serif';
+          const label = `${wp.name} (${wp.elev}m)`;
+          const lw = ctx.measureText(label).width;
+          ctx.fillStyle = 'rgba(22, 45, 30, 0.9)';
+          ctx.fillRect(wp.x - lw * 0.5 - 5, wp.y - 38, lw + 10, 15);
+          ctx.fillStyle = '#F7F4ED';
+          ctx.fillText(label, wp.x - lw * 0.5, wp.y - 27);
+        });
+
+        ctx.restore();
+      }
+
+      // Eventos Ratón y Táctil para rotar e inclinar el 3D
+      canvas.addEventListener('mousedown', (e) => {
+        stopOrbit();
+        state.dragging = true;
+        state.lastX = e.clientX;
+        state.lastY = e.clientY;
+        canvas.style.cursor = 'grabbing';
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!state.dragging) return;
+        const dx = e.clientX - state.lastX;
+        const dy = e.clientY - state.lastY;
+        state.lastX = e.clientX;
+        state.lastY = e.clientY;
+        state.yaw += dx * 0.008;
+        state.pitch = Math.max(0, Math.min(1.18, state.pitch + dy * 0.006));
+        wpPopup.classList.add('hidden');
+        renderScene();
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (state.dragging) {
+          state.dragging = false;
+          canvas.style.cursor = 'grab';
+        }
+      });
+
+      canvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) {
+          stopOrbit();
+          state.dragging = true;
+          state.lastX = e.touches[0].clientX;
+          state.lastY = e.touches[0].clientY;
+        }
+      }, { passive: true });
+
+      canvas.addEventListener('touchmove', (e) => {
+        if (state.dragging && e.touches.length === 1) {
+          const dx = e.touches[0].clientX - state.lastX;
+          const dy = e.touches[0].clientY - state.lastY;
+          state.lastX = e.touches[0].clientX;
+          state.lastY = e.touches[0].clientY;
+          state.yaw += dx * 0.009;
+          state.pitch = Math.max(0, Math.min(1.18, state.pitch + dy * 0.007));
+          wpPopup.classList.add('hidden');
+          renderScene();
+        }
+      }, { passive: true });
+
+      canvas.addEventListener('touchend', () => {
+        state.dragging = false;
+      });
+
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.1 : 0.91;
+        state.zoom = Math.max(0.75, Math.min(2.1, state.zoom * factor));
+        wpPopup.classList.add('hidden');
+        renderScene();
+      }, { passive: false });
+
+      // Clic en waypoint para mostrar popup de altitud
+      canvas.addEventListener('click', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const cx = e.clientX - rect.left;
+        const cy = e.clientY - rect.top;
+
+        const hit = state.screenWaypoints.find(
+          (wp) => Math.hypot(cx - wp.x, cy - (wp.y - 18)) <= 16
+        );
+        if (hit) {
+          wpPopup.innerHTML = `
+            <p class="font-extrabold text-forestDeep uppercase">${hit.name}</p>
+            <p class="text-brownDeep font-semibold mt-0.5">Altitud: <strong>${hit.elev} msnm</strong></p>
+            <p class="text-[10px] text-oliveMid mt-0.5">${hit.coords[1].toFixed(4)}° N, ${Math.abs(hit.coords[0]).toFixed(4)}° O</p>
+          `;
+          wpPopup.style.left = `${Math.min(rect.width - 190, Math.max(12, hit.x - 80))}px`;
+          wpPopup.style.top = `${Math.max(12, hit.y - 92)}px`;
+          wpPopup.classList.remove('hidden');
+        } else {
+          wpPopup.classList.add('hidden');
+        }
+      });
+
+      document.getElementById('c3d-zoom-in').addEventListener('click', () => {
+        state.zoom = Math.min(2.1, state.zoom * 1.18);
+        renderScene();
+      });
+
+      document.getElementById('c3d-zoom-out').addEventListener('click', () => {
+        state.zoom = Math.max(0.75, state.zoom * 0.85);
+        renderScene();
+      });
+
+      window.addEventListener('resize', renderScene);
+
+      // API pública para todos los botones superiores y selector de rutas
+      canvasEngine = {
+        setView(pitchDeg, yawDeg, zoomVal, centerCoords) {
+          if (typeof pitchDeg === 'number') state.pitch = pitchDeg * (Math.PI / 180);
+          if (typeof yawDeg === 'number') state.yaw = yawDeg * (Math.PI / 180);
+          if (typeof zoomVal === 'number') state.zoom = zoomVal;
+          if (Array.isArray(centerCoords)) {
+            state.centerLng = centerCoords[0];
+            state.centerLat = centerCoords[1];
+          }
+          wpPopup.classList.add('hidden');
+          renderScene();
+        },
+        stepOrbit() {
+          state.yaw += 0.006;
+          renderScene();
+        },
+        setExaggeration(val) {
+          state.exaggeration = val;
+          renderScene();
+        },
+        setContours(visible) {
+          state.contours = visible;
+          renderScene();
+        },
+        updateRoute() {
+          wpPopup.classList.add('hidden');
+          renderScene();
+        }
+      };
+
+      renderScene();
+    }
+
+    function buildRouteGeoJSON(route) {
+      return {
+        type: 'FeatureCollection',
+        features: [
+          {
+            type: 'Feature',
+            properties: { name: route.name, distance: route.distance },
+            geometry: {
+              type: 'LineString',
+              coordinates: route.coordinates
+            }
+          }
+        ]
+      };
+    }
+
+    function buildWaypointsGeoJSON(route) {
+      return {
+        type: 'FeatureCollection',
+        features: route.waypoints.map(wp => ({
+          type: 'Feature',
+          properties: { name: wp.name, elev: wp.elev },
+          geometry: {
+            type: 'Point',
+            coordinates: wp.coords
+          }
+        }))
+      };
+    }
+
+    // -----------------------------------------------------------------------
+    // C. CONTROLES DE CÁMARA 3D, CURVAS DE NIVEL Y SELECCIÓN DE RUTAS
+    // -----------------------------------------------------------------------
+    function stopOrbit() {
+      if (isOrbiting) {
+        isOrbiting = false;
+        if (orbitAnimId) cancelAnimationFrame(orbitAnimId);
+        const btn = document.getElementById('btn-orbit');
+        if (btn) {
+          btn.classList.remove('bg-accent', 'text-white');
+          btn.classList.add('bg-sageLight', 'text-forestDeep');
+        }
+      }
+    }
+
+    function setCamera3D() {
+      stopOrbit();
+      if (map3D) {
+        map3D.easeTo({ pitch: 60, bearing: -22, zoom: 13.7, duration: 900 });
+      } else if (canvasEngine) {
+        canvasEngine.setView(58, -22, 1.05, CAMP_CENTER);
+      }
+    }
+
+    function setCamera2D() {
+      stopOrbit();
+      if (map3D) {
+        map3D.easeTo({ pitch: 0, bearing: 0, zoom: 13.5, duration: 900 });
+      } else if (canvasEngine) {
+        canvasEngine.setView(0, 0, 1.0, CAMP_CENTER);
+      }
+    }
+
+    function flyToBaseCamp() {
+      stopOrbit();
+      if (map3D) {
+        map3D.flyTo({ center: CAMP_CENTER, zoom: 15.2, pitch: 62, bearing: -15, duration: 1100 });
+      } else if (canvasEngine) {
+        canvasEngine.setView(60, -15, 1.55, CAMP_CENTER);
+      }
+    }
+
+    function toggleOrbit360() {
+      if (!map3D && !canvasEngine) return;
+      const btn = document.getElementById('btn-orbit');
+      if (isOrbiting) {
+        stopOrbit();
+        return;
+      }
+      isOrbiting = true;
+      btn.classList.remove('bg-sageLight', 'text-forestDeep');
+      btn.classList.add('bg-accent', 'text-white');
+
+      function rotateStep() {
+        if (!isOrbiting) return;
+        if (map3D) {
+          map3D.setBearing((map3D.getBearing() + 0.25) % 360);
+        } else if (canvasEngine) {
+          canvasEngine.stepOrbit();
+        }
+        orbitAnimId = requestAnimationFrame(rotateStep);
+      }
+      rotateStep();
+    }
+
+    function toggleExaggeration() {
+      const btn = document.getElementById('btn-exaggeration');
+      currentExaggeration = currentExaggeration === 1.75 ? 2.5 : 1.75;
+      if (map3D) {
+        map3D.setTerrain({ source: 'terrain-dem', exaggeration: currentExaggeration });
+      } else if (canvasEngine) {
+        canvasEngine.setExaggeration(currentExaggeration);
+      }
+      btn.textContent = `Relieve: ${currentExaggeration}x`;
+    }
+
+    function toggleContours() {
+      contoursVisible = !contoursVisible;
+      const vis = contoursVisible ? 'visible' : 'none';
+      if (map3D) {
+        if (map3D.getLayer('contour-lines-layer')) map3D.setLayoutProperty('contour-lines-layer', 'visibility', vis);
+        if (map3D.getLayer('contour-labels-layer')) map3D.setLayoutProperty('contour-labels-layer', 'visibility', vis);
+      } else if (canvasEngine) {
+        canvasEngine.setContours(contoursVisible);
+      }
+
+      const btn = document.getElementById('btn-contours');
+      btn.textContent = contoursVisible ? 'Curvas Nivel: ON' : 'Curvas Nivel: OFF';
+    }
+
+    function selectMapRoute(index) {
+      stopOrbit();
+      currentRouteIndex = index;
+      const route = BENAGEBER_ROUTES[index];
+
+      // Actualizar botones visuales de selección y contraste de etiquetas
+      const defaultTagColors = ['text-neonLime', 'text-accent', 'text-oliveMid'];
+      BENAGEBER_ROUTES.forEach((_, idx) => {
+        const btn = document.getElementById(`route-btn-${idx}`);
+        if (!btn) return;
+        const levelTag = btn.querySelector('.route-level-tag');
+        if (idx === index) {
+          btn.classList.remove('bg-cardWarm', 'text-forestDeep', 'border-oliveMid/20');
+          btn.classList.add('bg-forestDeep', 'text-white', 'border-forestDeep', 'shadow-sm');
+          if (levelTag) {
+            levelTag.classList.remove('text-accent', 'text-oliveMid');
+            levelTag.classList.add('text-neonLime');
+          }
+        } else {
+          btn.classList.remove('bg-forestDeep', 'text-white', 'border-forestDeep', 'shadow-sm');
+          btn.classList.add('bg-cardWarm', 'text-forestDeep', 'border-oliveMid/20');
+          if (levelTag) {
+            levelTag.classList.remove('text-neonLime', 'text-accent', 'text-oliveMid');
+            levelTag.classList.add(defaultTagColors[idx] || 'text-oliveMid');
+          }
+        }
+      });
+
+      // Actualizar ficha técnica
+      document.getElementById('route-stat-dist').textContent = route.distance;
+      document.getElementById('route-stat-elev').textContent = route.elevationGain;
+      document.getElementById('route-stat-time').textContent = route.duration;
+      document.getElementById('route-stat-desc').textContent = route.description;
+      document.getElementById('route-stat-alt').textContent = route.altRange;
+
+      renderElevationProfile(route);
+
+      // Actualizar trazado y enfocar cámara 3D en MapLibre o Canvas Engine
+      if (map3D && map3D.getSource('active-route')) {
+        map3D.getSource('active-route').setData(buildRouteGeoJSON(route));
+        map3D.getSource('active-waypoints').setData(buildWaypointsGeoJSON(route));
+
+        const bounds = new maplibregl.LngLatBounds();
+        route.coordinates.forEach(c => bounds.extend([c[0], c[1]]));
+        map3D.fitBounds(bounds, { padding: 70, pitch: 58, bearing: -20, duration: 1100 });
+      } else if (canvasEngine) {
+        const viewPresets = [
+          { pitch: 56, yaw: -22, zoom: 1.05, center: [-1.106, 39.711] },
+          { pitch: 58, yaw: -35, zoom: 0.96, center: [-1.095, 39.716] },
+          { pitch: 55, yaw: 14, zoom: 1.25, center: [-1.100, 39.705] }
+        ];
+        const preset = viewPresets[index] || viewPresets[0];
+        canvasEngine.setView(preset.pitch, preset.yaw, preset.zoom, preset.center);
+      }
+    }
+
+    function renderElevationProfile(route) {
+      const svg = document.getElementById('elevation-svg');
+      if (!svg) return;
+      const pts = route.profile;
+      const minVal = Math.min(...pts) - 15;
+      const maxVal = Math.max(...pts) + 15;
+      const width = 240;
+      const height = 50;
+
+      const coords = pts.map((val, i) => {
+        const x = (i / (pts.length - 1)) * width;
+        const y = height - ((val - minVal) / (maxVal - minVal)) * height;
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      });
+
+      const areaPath = `M 0,${height} L ${coords.join(' L ')} L ${width},${height} Z`;
+      const linePath = `M ${coords.join(' L ')}`;
+
+      svg.innerHTML = `
+        <path d="${areaPath}" fill="#4A684C" fill-opacity="0.28" />
+        <path d="${linePath}" fill="none" stroke="#FF5E1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // D. DESCARGA REAL DE ARCHIVOS GPX Y GEOJSON DE CADA RUTA Y PACK COMPLETO
+    // -----------------------------------------------------------------------
+    function showDownloadFeedback(text) {
+      const el = document.getElementById('download-feedback');
+      if (!el) return;
+      el.textContent = text;
+      el.classList.remove('hidden');
+      clearTimeout(window._dlToastTimer);
+      window._dlToastTimer = setTimeout(() => {
+        el.classList.add('hidden');
+      }, 4500);
+    }
+
+    function triggerFileDownload(content, mimeType, filename) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showDownloadFeedback(`✓ Archivo descargado: ${filename}`);
+    }
+
+    function downloadRouteByIndex(index, format) {
+      selectMapRoute(index);
+      downloadCurrentRoute(format);
+    }
+
+    function downloadCurrentRoute(format) {
+      const route = BENAGEBER_ROUTES[currentRouteIndex];
+
+      if (format === 'gpx') {
+        const trkpts = route.coordinates.map(c =>
+          `      <trkpt lat="${c[1]}" lon="${c[0]}"><ele>${c[2]}</ele></trkpt>`
+        ).join('\n');
+
+        const wpts = route.waypoints.map(w =>
+          `  <wpt lat="${w.coords[1]}" lon="${w.coords[0]}"><ele>${w.elev}</ele><name>${w.name}</name></wpt>`
+        ).join('\n');
+
+        const content = `<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Campamento Castrizo y Vivac - Benageber" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>${route.name}</name>
+    <desc>${route.description} (${route.distance}, ${route.elevationGain})</desc>
+  </metadata>
+${wpts}
+  <trk>
+    <name>${route.name}</name>
+    <trkseg>
+${trkpts}
+    </trkseg>
+  </trk>
+</gpx>`;
+        triggerFileDownload(content, 'application/gpx+xml', `${route.id}-benageber.gpx`);
+      } else {
+        const geojsonObj = {
+          type: 'FeatureCollection',
+          name: route.name,
+          properties: {
+            campamento: 'Campamento Castrizo y Vivac (Benagéber, Valencia)',
+            distance: route.distance,
+            elevationGain: route.elevationGain,
+            duration: route.duration
+          },
+          features: [
+            ...buildRouteGeoJSON(route).features,
+            ...buildWaypointsGeoJSON(route).features
+          ]
+        };
+        triggerFileDownload(JSON.stringify(geojsonObj, null, 2), 'application/geo+json', `${route.id}-benageber.geojson`);
+      }
+    }
+
+    function downloadAllRoutesGPX() {
+      const allTracks = BENAGEBER_ROUTES.map(route => {
+        const trkpts = route.coordinates.map(c =>
+          `      <trkpt lat="${c[1]}" lon="${c[0]}"><ele>${c[2]}</ele></trkpt>`
+        ).join('\n');
+        return `  <trk>
+    <name>${route.name} (${route.distance} · ${route.elevationGain})</name>
+    <desc>${route.description}</desc>
+    <trkseg>
+${trkpts}
+    </trkseg>
+  </trk>`;
+      }).join('\n');
+
+      const content = `<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Campamento Castrizo y Vivac - Benageber" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Pack Completo Rutas Oficiales - Campamento Castrizo y Vivac (Benagéber)</name>
+    <desc>Las 3 rutas topográficas oficiales del campamento en Benagéber (Valencia).</desc>
+  </metadata>
+${allTracks}
+</gpx>`;
+
+      triggerFileDownload(content, 'application/gpx+xml', 'rutas-oficiales-campamento-benageber.gpx');
+    }
+
+    // -----------------------------------------------------------------------
+    // E. INTERACCIONES DE NAVEGACIÓN, HORARIO, TURNOS DE 15 DÍAS Y FORMULARIO
+    // -----------------------------------------------------------------------
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconHamburger = document.getElementById('icon-hamburger');
+    const iconClose = document.getElementById('icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      iconHamburger.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconHamburger.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    function switchSchedule(type) {
+      const tabs = {
+        'base': {
+          tab: document.getElementById('tab-base'),
+          panel: document.getElementById('schedule-base')
+        },
+        'primer-dia': {
+          tab: document.getElementById('tab-primer-dia'),
+          panel: document.getElementById('schedule-primer-dia')
+        },
+        'vivac': {
+          tab: document.getElementById('tab-vivac'),
+          panel: document.getElementById('schedule-vivac')
+        }
+      };
+
+      Object.keys(tabs).forEach(key => {
+        const { tab, panel } = tabs[key];
+        if (!tab || !panel) return;
+        const isActive = key === type;
+        panel.classList.toggle('hidden', !isActive);
+        tab.setAttribute('aria-selected', String(isActive));
+        if (isActive) {
+          tab.classList.add('bg-forestDeep', 'text-white', 'shadow-sm');
+          tab.classList.remove('text-brownDeep/80');
+        } else {
+          tab.classList.remove('bg-forestDeep', 'text-white', 'shadow-sm');
+          tab.classList.add('text-brownDeep/80');
+        }
+      });
+    }
+
+    function selectShift(shiftName, btnElement) {
+      document.querySelectorAll('.shift-btn').forEach(btn => {
+        btn.classList.remove('bg-forestDeep', 'text-white', 'border-forestDeep', 'shadow-md');
+        btn.classList.add('bg-cardWarm', 'text-forestDeep', 'border-oliveMid/25');
+        const label = btn.querySelector('span:first-child');
+        if (label) {
+          label.classList.remove('text-neonLime');
+          label.classList.add('text-oliveMid');
+        }
+      });
+
+      btnElement.classList.remove('bg-cardWarm', 'text-forestDeep', 'border-oliveMid/25');
+      btnElement.classList.add('bg-forestDeep', 'text-white', 'border-forestDeep', 'shadow-md');
+      const activeLabel = btnElement.querySelector('span:first-child');
+      if (activeLabel) {
+        activeLabel.classList.remove('text-oliveMid');
+        activeLabel.classList.add('text-neonLime');
+      }
+
+      const shiftSelect = document.getElementById('preferred-shift');
+      if (shiftSelect) shiftSelect.value = shiftName;
+    }
+
+    function selectModalityAndScroll(modalityValue) {
+      const modalitySelect = document.getElementById('modality');
+      if (modalitySelect) modalitySelect.value = modalityValue;
+      resetContactForm();
+      const contactSection = document.getElementById('contacto');
+      if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const formError = document.getElementById('form-error');
+    const formConfirmation = document.getElementById('form-confirmation');
+    const confirmationSummary = document.getElementById('confirmation-summary');
+    const mailtoLink = document.getElementById('mailto-link');
+
+    contactForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const tutorName = document.getElementById('tutor-name').value.trim();
+      const tutorEmail = document.getElementById('tutor-email').value.trim();
+      const participantAge = document.getElementById('participant-age').value;
+      const modality = document.getElementById('modality').value;
+      const preferredShift = document.getElementById('preferred-shift').value;
+      const message = document.getElementById('message').value.trim();
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!tutorName || !emailRegex.test(tutorEmail) || !participantAge || !modality || !message) {
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      formError.classList.add('hidden');
+      confirmationSummary.innerHTML = `
+        <p><strong>Padre / Madre / Tutor:</strong> ${escapeHtml(tutorName)}</p>
+        <p><strong>Email:</strong> ${escapeHtml(tutorEmail)}</p>
+        <p><strong>Edad participante:</strong> ${escapeHtml(participantAge)}</p>
+        <p><strong>Modalidad (15 días):</strong> ${escapeHtml(modality)}</p>
+        <p><strong>Turno preferido:</strong> ${escapeHtml(preferredShift)}</p>
+        <p><strong>Consulta:</strong> ${escapeHtml(message)}</p>
+      `;
+
+      const subject = encodeURIComponent(`Pre-reserva 15 días - Campamento Castrizo y Vivac (${tutorName})`);
+      const bodyText = `Hola Carlos y equipo de Campamento Castrizo y Vivac,\n\nSolicito información / pre-reserva de plaza para la estancia de 15 días:\n\n- Padre/Madre/Tutor: ${tutorName}\n- Email: ${tutorEmail}\n- Edad del participante: ${participantAge}\n- Modalidad: ${modality}\n- Turno de 15 días: ${preferredShift}\n\nConsulta:\n${message}\n\nUn saludo.`;
+      mailtoLink.href = `mailto:info@campamentocastrizoyvivac.es?subject=${subject}&body=${encodeURIComponent(bodyText)}`;
+
+      contactForm.classList.add('hidden');
+      formConfirmation.classList.remove('hidden');
+    });
+
+    function resetContactForm() {
+      formConfirmation.classList.add('hidden');
+      contactForm.classList.remove('hidden');
+      formError.classList.add('hidden');
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    function toggleLegalModal() {
+      document.getElementById('legal-modal').classList.toggle('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const modal = document.getElementById('legal-modal');
+        if (!modal.classList.contains('hidden')) modal.classList.add('hidden');
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTopographic3DMap();
+
+      const revealElements = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      revealElements.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
